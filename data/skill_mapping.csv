@@ -1,0 +1,16 @@
+course_id,skills
+CRS001,spreadsheets;sql;tableau;analytics
+CRS002,python;pandas;sql;visualizacao
+CRS003,ml;regressao;classificacao;svm
+CRS004,python;algoritmos;logica
+CRS005,sql;bancos;analytics
+CRS006,gcp;dataflow;bigquery;pipelines
+CRS007,tableau;data viz;dashboards;storytelling
+CRS008,python;sql;git;wrangling
+CRS009,python;pandas;matplotlib;scikit-learn
+CRS010,deep learning;tensorflow;redes neurais
+CRS011,python;pandas;numpy;visualizacao
+CRS012,bi;data warehousing;dashboards;modelagem
+CRS013,azure;data lake;synapse;engenharia de dados
+CRS014,python;estatistica;visualizacao
+CRS015,etl;airflow;kafka;pipelines

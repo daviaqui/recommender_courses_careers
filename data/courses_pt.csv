@@ -1,0 +1,889 @@
+course_id,Título,provider,level,skills,rating,tags,description
+CRSCF0FFB,(ISC)² Profissional certificado em segurança de sistemas (SSCP),(ISC)²,Beginner,,4.7,ESPECIALIZAÇÃO,"(ISC)² Systems Security Certified Practitioner (SSCP) — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,3k"
+CRS293077,Um curso intensivo sobre causalidade: inferindo efeitos causais a partir de dados observacionais,University of Pennsylvania,Intermediate,,4.7,CURSO,Um curso intensivo em causalidade: inferindo efeitos causais a partir de dados observacionais - Intermediário - CURSO. Alunos matriculados: 17k
+CRS0DB78D,Um curso intensivo em ciência de dados,Johns Hopkins University,Mixed,,4.5,CURSO,Um curso intensivo em ciência de dados - Misto - CURSO. Alunos matriculados: 130k
+CRS59B472,Kit de ferramentas para estudantes de direito,Yale University,Mixed,,4.7,CURSO,Kit de ferramentas para estudantes de direito - misto - CURSO. Alunos matriculados: 91k
+CRS398C98,Uma vida de felicidade e realização,Indian School of Business,Mixed,,4.8,CURSO,Uma Vida de Felicidade e Realização - Mista - CURSO. Alunos matriculados: 320k
+CRSEF7B77,TDAH: estratégias cotidianas para alunos do ensino fundamental,University at Buffalo,Beginner,,4.7,CURSO,TDAH: Estratégias do Cotidiano para Alunos do Ensino Fundamental — Iniciante — CURSO. Alunos matriculados: 39k
+CRS116BDA,IA para todos,deeplearning.ai,Beginner,,4.8,CURSO,IA para todos - Iniciante - CURSO. Alunos matriculados: 350k
+CRSF59C1A,IA para tratamento médico,deeplearning.ai,Intermediate,,4.8,CURSO,"IA para tratamento médico - intermediário - CURSO. Alunos matriculados: 2,4k"
+CRS32E06B,Fundações de IA para todos,IBM,Beginner,,4.7,ESPECIALIZAÇÃO,Fundações de IA para todos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 61k
+CRS6CF632,IA para diagnóstico médico,deeplearning.ai,Intermediate,,4.7,CURSO,IA para Diagnóstico Médico — Intermediário — CURSO. Alunos matriculados: 12k
+CRSC90748,IA para prognóstico médico,deeplearning.ai,Intermediate,,4.6,CURSO,IA para Prognóstico Médico - Intermediário - CURSO. Alunos matriculados: 4k
+CRSF327AB,IA para Medicina,deeplearning.ai,Intermediate,,4.7,ESPECIALIZAÇÃO,IA para Medicina — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 13k
+CRSF73943,Fundamentos da AWS,Amazon Web Services,Beginner,,4.6,ESPECIALIZAÇÃO,Fundamentos da AWS — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 130k
+CRSFF7592,Fundamentos da AWS: abordando riscos de segurança,Amazon Web Services,Beginner,,4.3,CURSO,Fundamentos da AWS: abordando riscos de segurança — Iniciante — CURSO. Alunos matriculados: 11k
+CRS8F0993,Fundamentos da AWS: criando aplicativos sem servidor,Amazon Web Services,Beginner,,4.7,CURSO,Fundamentos da AWS: Construindo aplicativos sem servidor — Iniciante — CURSO. Alunos matriculados: 27k
+CRSACB659,Fundamentos da AWS: tornando-se nativo da nuvem,Amazon Web Services,Beginner,,4.7,CURSO,Fundamentos da AWS: Tornando-se nativo da nuvem — Iniciante — CURSO. Alunos matriculados: 110k
+CRSEB752E,Fundamentos da AWS: migrando para a nuvem,Amazon Web Services,Intermediate,,4.5,CURSO,Fundamentos da AWS: Migrando para a nuvem — Intermediário — CURSO. Alunos matriculados: 13k
+CRSC10BBD,Cosmovisões e educação aborígenes,University of Toronto,Mixed,,4.7,CURSO,"Cosmovisões Aborígenes e Educação - Mista - CURSO. Alunos matriculados: 6,6k"
+CRSE25144,Inglês Acadêmico: Escrita,"University of California, Irvine",Beginner,,4.7,ESPECIALIZAÇÃO,Inglês Acadêmico: Escrita — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 540k
+CRS04A9B5,Fundamentos acelerados da ciência da computação,University of Illinois at Urbana-Champaign,Intermediate,,4.7,ESPECIALIZAÇÃO,Fundamentos Acelerados da Ciência da Computação - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 22k
+CRS824AE3,Controles de acesso,(ISC)²,Beginner,,4.6,CURSO,"Controles de acesso — Iniciante — CURSO. Alunos matriculados: 2,9k"
+CRSFD8F14,Análise Contábil,University of Pennsylvania,Mixed,,4.5,CURSO,Análise Contábil — Mista — CURSO. Alunos matriculados: 80k
+CRS74E6A1,Contabilização para tomada de decisão,University of Michigan,Intermediate,,4.8,CURSO,"Contabilidade para Tomada de Decisão - Intermediário - CURSO. Alunos matriculados: 9,9k"
+CRS5B63FB,Alcançando o Sucesso Pessoal e Profissional,University of Pennsylvania,Beginner,,4.7,ESPECIALIZAÇÃO,Alcançando o Sucesso Pessoal e Profissional — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRSDA7FBD,Atualização no manejo de pacientes com diabetes mellitus tipo 2,Universidad Nacional Autónoma de México,Mixed,,4.8,CURSO,Atualização no manejo de pacientes com diabetes mellitus tipo 2 — Misto — CURSO. Alunos matriculados: 23k
+CRS833D1C,Tratamento de Dependências: Habilidades Clínicas para Profissionais de Saúde,Yale University,Beginner,,4.8,CURSO,"Tratamento de Dependências: Habilidades Clínicas para Profissionais de Saúde - Iniciante - CURSO. Alunos matriculados: 9,2k"
+CRS5C08A8,Análise de negócios avançada,University of Colorado Boulder,Intermediate,,4.5,ESPECIALIZAÇÃO,Advanced Business Analytics – Intermediário – ESPECIALIZAÇÃO. Alunos matriculados: 78k
+CRS203770,Ciência de dados avançada com IBM,IBM,Advanced,,4.4,ESPECIALIZAÇÃO,Ciência de Dados Avançada com IBM — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 320k
+CRS545F15,Aprendizado de máquina avançado,National Research University Higher School of Economics,Advanced,,4.5,ESPECIALIZAÇÃO,Aprendizado de Máquina Avançado — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 190k
+CRSC9E6E2,Aprendizado de máquina avançado com TensorFlow no Google Cloud Platform,Google Cloud,Advanced,,4.5,ESPECIALIZAÇÃO,Aprendizado de máquina avançado com TensorFlow no Google Cloud Platform — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 35k
+CRS411109,"Avaliação e Estratégia Avançada - M&A, Private Equity e Venture Capital",Erasmus University Rotterdam,Advanced,,4.7,CURSO,"Avaliação e Estratégia Avançada - M&A, Private Equity e Venture Capital - Avançado - CURSO. Alunos matriculados: 29k"
+CRS9E03D9,Publicidade e Sociedade,Duke University,Mixed,,4.8,CURSO,Publicidade e Sociedade — Mista — CURSO. Alunos matriculados: 14k
+CRSA1493D,Era das Catedrais,Yale University,Beginner,,4.7,CURSO,Era das Catedrais — Iniciante — CURSO. Alunos matriculados: 21k
+CRSFC05F2,Desenvolvimento Ágil,University of Virginia,Beginner,,4.7,ESPECIALIZAÇÃO,Desenvolvimento Ágil — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 94k
+CRSA0E868,Ágil encontra Design Thinking,University of Virginia,Beginner,,4.7,CURSO,Agile encontra Design Thinking - Iniciante - CURSO. Alunos matriculados: 69k
+CRSD0E994,Ágil com Atlassian Jira,Atlassian,Beginner,,4.7,CURSO,Ágil com Atlassian Jira — Iniciante — CURSO. Alunos matriculados: 40k
+CRS594852,Ágil e Scrum no trabalho em projetos e produtos,ScrumTrek,Beginner,,4.9,CURSO,Ágil e Scrum no trabalho em projetos e produtos - Iniciante - CURSO. Alunos matriculados: 12k
+CRS9EF389,Caixa de ferramentas algorítmica,University of California San Diego,Intermediate,,4.7,CURSO,Caixa de ferramentas algorítmica - Intermediário - CURSO. Alunos matriculados: 220k
+CRSF67D4A,Algoritmos,Stanford University,Intermediate,,4.8,ESPECIALIZAÇÃO,Algoritmos — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 150k
+CRSEE6C33,Algoritmos para Sistemas de Gerenciamento de Bateria,University of Colorado System,Intermediate,,4.8,ESPECIALIZAÇÃO,Algoritmos para Sistemas de Gerenciamento de Baterias — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRSED27E9,Direito Contratual Americano I,Yale University,Beginner,,4.9,CURSO,Direito Contratual Americano I - Iniciante - CURSO. Alunos matriculados: 18k
+CRS25614C,Uma introdução ao direito americano,University of Pennsylvania,Beginner,,4.8,CURSO,Uma Introdução ao Direito Americano - Iniciante - CURSO. Alunos matriculados: 23k
+CRS80515D,Uma introdução à neurociência do consumidor e ao neuromarketing,Copenhagen Business School,Beginner,,4.7,CURSO,Uma Introdução à Neurociência do Consumidor e Neuromarketing - Iniciante - CURSO. Alunos matriculados: 69k
+CRS45B14A,Uma introdução à programação da Internet das Coisas (IOT),"University of California, Irvine",Beginner,,4.6,ESPECIALIZAÇÃO,Uma Introdução à Programação da Internet das Coisas (IOT) — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 270k
+CRS9BE5B9,Analisando: Alfabetizações numéricas e digitais,Macquarie University,Beginner,,4.6,ESPECIALIZAÇÃO,"Analisando: Alfabetização numérica e digital — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 7,9k"
+CRSE080E3,Anatomia,University of Michigan,Beginner,,4.8,ESPECIALIZAÇÃO,Anatomia — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 30k
+CRS560C95,"Anatomia do tórax, abdômen e pelve",Yale University,Intermediate,,4.8,CURSO,"Anatomia do Peito, Abdômen e Pelve - Intermediário - CURSO. Alunos matriculados: 36k"
+CRSA22E20,Anatomia: Sistemas Musculoesquelético e Tegumentar,University of Michigan,Beginner,,4.8,CURSO,Anatomia: Sistemas Musculoesquelético e Tegumentar — Iniciante — CURSO. Alunos matriculados: 20k
+CRS5E025C,Filosofia Antiga: Aristóteles e seus sucessores,University of Pennsylvania,Mixed,,4.8,CURSO,"Filosofia Antiga: Aristóteles e Seus Sucessores — Mista — CURSO. Alunos matriculados: 8,1k"
+CRS2EE27D,Desenvolvimento de aplicativos Android,Vanderbilt University,Beginner,,4.5,ESPECIALIZAÇÃO,Desenvolvimento de Aplicativos Android — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 120k
+CRSA6689B,Comportamento e bem-estar animal,The University of Edinburgh,Mixed,,4.8,CURSO,Comportamento e Bem-Estar Animal - Misto - CURSO. Alunos matriculados: 71k
+CRS12A4EF,Administração de Antibióticos,Stanford University,Advanced,,4.5,CURSO,Administração de Antibióticos - Avançado - CURSO. Alunos matriculados: 11k
+CRS5060D5,Anticorrupção: Introdução aos conceitos e perspectiva prática,Universidad Nacional Autónoma de México,Beginner,,4.8,CURSO,Anticorrupção: Introdução aos conceitos e perspectiva prática — Iniciante — CURSO. Alunos matriculados: 11k
+CRS4AB97E,Resistência antimicrobiana – teoria e métodos,Technical University of Denmark (DTU),Intermediate,,4.6,CURSO,Resistência antimicrobiana – teoria e métodos — Intermediário — CURSO. Alunos matriculados: 63k
+CRSFB1E29,Ciência de Dados Aplicada,IBM,Beginner,,4.6,ESPECIALIZAÇÃO,Ciência de Dados Aplicada — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 220k
+CRS10D9B5,Ponto final da ciência de dados aplicada,IBM,Intermediate,,4.7,CURSO,Capstone de Ciência de Dados Aplicada - Intermediário - CURSO. Alunos matriculados: 42k
+CRS000E9D,Ciência de dados aplicada com Python,University of Michigan,Intermediate,,4.5,ESPECIALIZAÇÃO,Ciência de Dados Aplicada com Python — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 480k
+CRS598A88,Aprendizado de máquina aplicado em Python,University of Michigan,Intermediate,,4.6,CURSO,Aprendizado de Máquina Aplicado em Python - Intermediário - CURSO. Alunos matriculados: 150k
+CRSC0259D,"Plotagem, gráficos e representação de dados aplicados em Python",University of Michigan,Intermediate,,4.6,CURSO,"Plotagem Aplicada, Gráficos e Representação de Dados em Python - Intermediário - CURSO. Alunos matriculados: 97k"
+CRSEC18CD,Aprenda a programar com Python,Universidad Austral,Beginner,,4.2,ESPECIALIZAÇÃO,"Aprenda a programar com Python — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 6,6k"
+CRS084D0C,Aprender,Universidad Nacional Autónoma de México,Mixed,,4.8,CURSO,Aprender — Misto — CURSO. Alunos matriculados: 200 mil
+CRSF1E5F5,Aprendendo a aprender: ferramentas mentais poderosas com as quais você pode dominar tópicos difíceis (Aprender a aprender),University of California San Diego,Beginner,,4.9,CURSO,Aprendendo a aprender: Ferramentas mentais poderosas com as quais você pode dominar tópicos difíceis (Aprender a aprender) — Iniciante — CURSO. Alunos matriculados: 180k
+CRS22D4A1,Arquitetura com Google Cloud Platform versão japonesa,Google Cloud,Intermediate,,4.5,ESPECIALIZAÇÃO,"Arquitetura com Google Cloud Platform Versão japonesa — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 4,2k"
+CRSDE61E4,Arquitetura com Google Compute Engine,Google Cloud,Intermediate,,4.7,ESPECIALIZAÇÃO,Arquitetura com Google Compute Engine — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 310k
+CRS759A72,Arquitetura com Google Kubernetes Engine versão japonesa,Google Cloud,Beginner,,4.5,ESPECIALIZAÇÃO,"Arquitetura com Google Kubernetes Engine Versão japonesa — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 3,9k"
+CRS5664FA,Universidade Estadual do Arizona TESOL,Arizona State University,Beginner,,4.9,CERTIFICADO PROFISSIONAL,Arizona State University TESOL - Iniciante - CERTIFICADO PROFISSIONAL. Alunos matriculados: 150k
+CRS6001AF,Arte e Atividade: Estratégias Interativas para Envolvimento com Arte,The Museum of Modern Art,Mixed,,4.8,CURSO,Arte e Atividade: Estratégias Interativas para Envolvimento com Arte — Misto — CURSO. Alunos matriculados: 79k
+CRSFC426C,Arte e Ideias: Ensinando com Temas,The Museum of Modern Art,Mixed,,4.8,CURSO,Arte e Ideias: Ensino com Temas — Misto — CURSO. Alunos matriculados: 31k
+CRS312040,Estratégia de Artes e Cultura,National Arts Strategies,Mixed,,4.6,CURSO,Estratégia de Artes e Cultura — Mista — CURSO. Alunos matriculados: 15k
+CRS0C1491,Gestão de Artes e Patrimônio,Università Bocconi,Mixed,,4.8,CURSO,Gestão das Artes e do Patrimônio — Misto — CURSO. Alunos matriculados: 15k
+CRSD07787,Noções básicas de planejamento e gerenciamento de projetos,University of Virginia,Beginner,,4.9,CURSO,Noções básicas de planejamento e gerenciamento de projetos — Iniciante — CURSO. Alunos matriculados: 10k
+CRS1340C5,Astrobiologia e a busca por vida extraterrestre,The University of Edinburgh,Mixed,,4.7,CURSO,Astrobiologia e a busca por vida extraterrestre — Mista — CURSO. Alunos matriculados: 66k
+CRS2643AD,Atenção Primária à Saúde: O Desafio das Doenças Não Transmissíveis,Pontificia Universidad Católica de Chile,Intermediate,,4.8,CURSO,Atenção Primária à Saúde: O Desafio das Doenças Não Transmissíveis — Intermediário — CURSO. Alunos matriculados: 33k
+CRS4548BE,Transtorno do espectro do autismo,"University of California, Davis",Mixed,,4.6,CURSO,Transtorno do Espectro Autista — Misto — CURSO. Alunos matriculados: 56k
+CRS5E91BB,Autodesk CAD/CAM para manufatura,Autodesk,Intermediate,,4.8,ESPECIALIZAÇÃO,"Autodesk CAD/CAM para Manufatura — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 7,3k"
+CRS47A714,Autodesk CAD/CAM/CAE para Engenharia Mecânica,Autodesk,Intermediate,,4.8,ESPECIALIZAÇÃO,"Autodesk CAD/CAM/CAE para Engenharia Mecânica — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 9,2k"
+CRSE0A7B9,Profissional certificado pela Autodesk: AutoCAD para preparação para exames de design e desenho,Autodesk,Advanced,,4.7,CURSO,Profissional certificado pela Autodesk: AutoCAD para preparação para exames de design e desenho - Avançado - CURSO. Alunos matriculados: 22k
+CRS67ADE8,Profissional certificado pela Autodesk: preparação para exame de Revit para projeto arquitetônico,Autodesk,Advanced,,4.7,CURSO,"Profissional certificado pela Autodesk: Preparação para exame de Revit para projeto arquitetônico - Avançado - CURSO. Alunos matriculados: 9,7k"
+CRS0C44A5,Fundamentos BIM para Engenheiros,National Taiwan University,Beginner,,4.6,CURSO,Fundamentos BIM para Engenheiros — Iniciante — CURSO. Alunos matriculados: 13k
+CRS3744A8,Estatísticas Básicas,University of Amsterdam,Beginner,,4.6,CURSO,Estatística Básica — Iniciante — CURSO. Alunos matriculados: 180k
+CRS1EE7BF,Estatística Bayesiana: do conceito à análise de dados,"University of California, Santa Cruz",Intermediate,,4.8,CURSO,Estatística Bayesiana: Do Conceito à Análise de Dados — Intermediário — CURSO. Alunos matriculados: 91k
+CRS113EA4,Estatística Bayesiana: Técnicas e Modelos,"University of California, Santa Cruz",Intermediate,,4.8,CURSO,Estatística Bayesiana: Técnicas e Modelos — Intermediário — CURSO. Alunos matriculados: 29k
+CRSF19183,Torne-se um instalador profissional certificado CBRS pelo Google,Google - Spectrum Sharing,Mixed,,4.9,CURSO,Torne-se um Instalador Profissional Certificado CBRS pelo Google - Misto - CURSO. Alunos matriculados: 210k
+CRS615510,Torne-se um jornalista: relate as notícias!,Michigan State University,Beginner,,4.7,ESPECIALIZAÇÃO,Torne-se um jornalista: relate as notícias! — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 28k
+CRSD470D5,Torne-se um agente de mudança empresarial sustentável,University of Colorado System,Intermediate,,4.7,ESPECIALIZAÇÃO,"Torne-se um Agente de Mudança Empresarial Sustentável - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 4,2k"
+CRSB3C022,Tornando-se um Agente Esportivo,Case Western Reserve University,Beginner,,4.7,CURSO,"Tornando-se Agente Esportivo - Iniciante - CURSO. Alunos matriculados: 6,5k"
+CRS8337A8,Tornando-se um agente de mudança: Introdução à Inovação Social,University of Cape Town,Beginner,,4.8,CURSO,Tornando-se um agente de mudança: Introdução à Inovação Social — Iniciante — CURSO. Alunos matriculados: 61k
+CRS5D1F6A,Finanças Comportamentais,Duke University,Mixed,,4.4,CURSO,Finanças Comportamentais — Mistas — CURSO. Alunos matriculados: 55k
+CRS9D8659,Além dos Objetivos de Desenvolvimento Sustentável (ODS): Abordando a Sustentabilidade e o Desenvolvimento,University of Michigan,Mixed,,4.6,CURSO,"Além dos Objetivos de Desenvolvimento Sustentável (ODS): Abordando a Sustentabilidade e o Desenvolvimento — Misto — CURSO. Alunos matriculados: 2,3k"
+CRSD405C8,Big Data – Introdução ao uso prático de big data,Universitat Autònoma de Barcelona,Beginner,,4.5,ESPECIALIZAÇÃO,"Big Data – Introdução ao uso prático de massivo dados — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 8,8k"
+CRS241358,Biohacking a saúde do seu cérebro,Emory University,Beginner,,4.6,CURSO,Biohacking a saúde do seu cérebro - Iniciante - CURSO. Alunos matriculados: 35k
+CRS4E562A,Biologia encontra programação: Bioinformática para iniciantes,University of California San Diego,Beginner,,4.4,CURSO,Biologia encontra programação: Bioinformática para iniciantes — Iniciante — CURSO. Alunos matriculados: 88k
+CRS7B2ED8,Bioestatística em Saúde Pública,Johns Hopkins University,Beginner,,4.8,ESPECIALIZAÇÃO,Bioestatística em Saúde Pública — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRS1CBBB4,Aprendizagem mista de idiomas: design e prática para professores,University of Colorado Boulder,Intermediate,,4.8,CURSO,"Aprendizagem combinada de línguas: design e prática para professores - intermediário - CURSO. Alunos matriculados: 1,9k"
+CRS3CC377,Blockchain,University at Buffalo,Intermediate,,4.6,ESPECIALIZAÇÃO,Blockchain — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 68k
+CRS1882C2,Revolução Blockchain,INSEAD,Beginner,,4.7,ESPECIALIZAÇÃO,Revolução Blockchain — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 21k
+CRSD43712,Revolução Blockchain em Serviços Financeiros,INSEAD,Beginner,,4.6,ESPECIALIZAÇÃO,"Revolução Blockchain em Serviços Financeiros — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 1,6k"
+CRS08D9E6,Blockchain: Fundações e Casos de Uso,ConsenSys Academy,Beginner,,4.7,CURSO,Blockchain: Fundamentos e Casos de Uso — Iniciante — CURSO. Alunos matriculados: 31k
+CRSBE835F,Aumentando a criatividade para a inovação,HEC Paris,Beginner,,4.9,CURSO,"Impulsionando a Criatividade para a Inovação — Iniciante — CURSO. Alunos matriculados: 9,5k"
+CRS59811F,"Gestão de Marca: Alinhando Negócios, Marca e Comportamento",London Business School,Beginner,,4.9,CURSO,"Gestão de Marca: Alinhando Negócios, Marca e Comportamento — Iniciante — CURSO. Alunos matriculados: 57k"
+CRS502D18,Branding: a jornada criativa,IE Business School,Beginner,,4.6,ESPECIALIZAÇÃO,Branding: A Jornada Criativa — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 26k
+CRS8877D3,Orçamento e Agendamento de Projetos,"University of California, Irvine",Mixed,,4.7,CURSO,Projetos de Orçamento e Cronograma — Misto — CURSO. Alunos matriculados: 84k
+CRS4ED553,Bugs 101: Interações Inseto-Humanos,University of Alberta,Beginner,,4.9,CURSO,Bugs 101: Interações Inseto-Humano - Iniciante - CURSO. Alunos matriculados: 15k
+CRSB29F15,Construa um computador moderno a partir dos primeiros princípios: do Nand ao Tetris (curso centrado em projetos),Hebrew University of Jerusalem,Mixed,,4.9,CURSO,Construa um computador moderno a partir dos primeiros princípios: do Nand ao Tetris (curso centrado em projetos) - Misto - CURSO. Alunos matriculados: 95k
+CRSA13335,Criação de pipelines de dados em lote no GCP,Google Cloud,Intermediate,,4.5,CURSO,"Construindo pipelines de dados em lote no GCP — Intermediário — CURSO. Alunos matriculados: 7,3k"
+CRS6F9A77,Construindo experiências de conversação com Dialogflow,Google Cloud,Beginner,,4.5,CURSO,Construindo experiências de conversação com Dialogflow — Iniciante — CURSO. Alunos matriculados: 22k
+CRSCDE58B,Criação de sistemas resilientes de análise de streaming no GCP,Google Cloud,Intermediate,,4.6,CURSO,"Construindo sistemas resilientes de análise de streaming no GCP — Intermediário — CURSO. Alunos matriculados: 5,8k"
+CRS9203D6,Construindo microsserviços Java escaláveis ​​com Spring Boot e Spring Cloud,Google Cloud,Intermediate,,4.3,CURSO,Construindo microsserviços Java escaláveis ​​com Spring Boot e Spring Cloud — Intermediário — CURSO. Alunos matriculados: 24k
+CRS0A6C79,Construindo suas habilidades de liderança,HEC Paris,Mixed,,4.5,CURSO,Construindo Suas Habilidades de Liderança - Misto - CURSO. Alunos matriculados: 67k
+CRSB2C9F5,Análise de negócios,University of Pennsylvania,Beginner,,4.6,ESPECIALIZAÇÃO,Business Analytics — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 280k
+CRS66A330,Inglês para negócios,Arizona State University,Intermediate,,4.7,ESPECIALIZAÇÃO,Inglês para Negócios — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 38k
+CRSC4D6ED,Habilidades de comunicação em inglês para negócios,University of Washington,Intermediate,,4.7,ESPECIALIZAÇÃO,Habilidades de comunicação em inglês para negócios - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 120k
+CRS409FC0,Inglês para Negócios: Networking,University of Washington,Intermediate,,4.7,CURSO,Inglês para Negócios: Networking - Intermediário - CURSO. Alunos matriculados: 77k
+CRS5E2B86,Fundações Empresariais,University of Pennsylvania,Beginner,,4.7,ESPECIALIZAÇÃO,Fundações Empresariais — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 510k
+CRSAE1AB2,Inovação no modelo de negócios,HEC Paris,Mixed,,4.7,CURSO,Inovação em Modelo de Negócios — Misto — CURSO. Alunos matriculados: 13k
+CRSB55082,Estatísticas e análises de negócios,Rice University,Beginner,,4.7,ESPECIALIZAÇÃO,Estatística e Análise Empresarial — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRS577408,Estratégias de negócios para um mundo melhor,University of Pennsylvania,Beginner,,4.7,ESPECIALIZAÇÃO,Estratégias de Negócios para Um Mundo Melhor — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 24k
+CRS86F750,Estratégia Empresarial,University of Virginia,Beginner,,4.7,ESPECIALIZAÇÃO,Estratégia Empresarial — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 89k
+CRS462BA7,Gestão de Tecnologia Empresarial,Indian School of Business,Beginner,,4.5,ESPECIALIZAÇÃO,Gestão de Tecnologia Empresarial — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 67k
+CRS3B6DD7,Transformação de negócios com Google Cloud,Google Cloud,Beginner,,4.7,CURSO,Transformação de negócios com Google Cloud — Iniciante — CURSO. Alunos matriculados: 10k
+CRS927084,Redação Empresarial,University of Colorado Boulder,Beginner,,4.8,CURSO,Redação Empresarial - Iniciante - CURSO. Alunos matriculados: 48k
+CRSEBD01E,Modelagem Empresarial e Financeira,University of Pennsylvania,Beginner,,4.5,ESPECIALIZAÇÃO,Modelagem Empresarial e Financeira — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 160k
+CRSCFD7A0,C para todos: fundamentos de programação,"University of California, Santa Cruz",Beginner,,4.5,CURSO,C para todos: Fundamentos de programação — Iniciante — CURSO. Alunos matriculados: 31k
+CRS0E0186,Programação C# para desenvolvimento de jogos em Unity,University of Colorado System,Beginner,,4.7,ESPECIALIZAÇÃO,Programação C# para Desenvolvimento de Jogos Unity — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 36k
+CRSBCF1BE,Rastreamento de Contatos COVID-19,Johns Hopkins University,Beginner,,4.9,CURSO,Rastreamento de Contatos COVID-19 — Iniciante — CURSO. Alunos matriculados: 220k
+CRS474BEC,COVID-19: O que você precisa saber (elegível para CME),Osmosis,Beginner,,4.8,CURSO,COVID-19: O que você precisa saber (elegível para CME) — Iniciante — CURSO. Alunos matriculados: 32k
+CRSDD714C,"Câmeras, exposição e fotografia",Michigan State University,Mixed,,4.7,CURSO,"Câmeras, Exposição e Fotografia - Mista - CURSO. Alunos matriculados: 130k"
+CRS4F6359,Caminho para a Excelência em Gerenciamento de Projetos,Pontificia Universidad Católica de Chile,Beginner,,4.7,CURSO,Caminho para a Excelência em Gerenciamento de Projetos — Iniciante — CURSO. Alunos matriculados: 340k
+CRSAC270E,"Capstone: Recuperando, Processando e Visualizando Dados com Python",University of Michigan,Mixed,,4.6,CURSO,"Capstone: Recuperando, Processando e Visualizando Dados com Python - Misto - CURSO. Alunos matriculados: 82k"
+CRS0BDDD5,Sucesso na carreira,"University of California, Irvine",Beginner,,4.4,ESPECIALIZAÇÃO,Sucesso na carreira - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 790k
+CRS770AF4,Desafiando a ciência forense: como a ciência deve falar aos tribunais,University of Lausanne,Beginner,,4.8,CURSO,Desafiando a Ciência Forense: Como a Ciência Deve Falar ao Tribunal — Iniciante — CURSO. Alunos matriculados: 31k
+CRSF033AE,Produtos Químicos e Saúde,Johns Hopkins University,Beginner,,4.7,CURSO,Química e Saúde — Iniciante — CURSO. Alunos matriculados: 23k
+CRS27FC53,Comportamento e bem-estar das galinhas,The University of Edinburgh,Mixed,,4.7,CURSO,Comportamento e bem-estar das galinhas - Misto - CURSO. Alunos matriculados: 19k
+CRSCF36B6,Nutrição Infantil e Culinária,Stanford University,Beginner,,4.7,CURSO,Nutrição Infantil e Culinária — Iniciante — CURSO. Alunos matriculados: 30k
+CRS2E9D9A,Chinês para HSK 1,Peking University,Beginner,,4.8,CURSO,Chinês para HSK 1 — Iniciante — CURSO. Alunos matriculados: 22k
+CRS6F1D12,Noções básicas de rede Cisco,Cisco,Beginner,,4.7,ESPECIALIZAÇÃO,Noções básicas de rede Cisco - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 57k
+CRSEEA865,Teoria Sociológica Clássica,University of Amsterdam,Mixed,,4.8,CURSO,Teoria Sociológica Clássica — Mista — CURSO. Alunos matriculados: 51k
+CRS581F71,Chaves para a gestão empresarial,IESE Business School,Beginner,,4.8,ESPECIALIZAÇÃO,Chaves para Gestão Empresarial - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 51k
+CRS605A68,Mudanças Climáticas e Saúde: Da Ciência à Ação,Yale University,Beginner,,4.6,ESPECIALIZAÇÃO,"Mudanças Climáticas e Saúde: Da Ciência à Ação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 4,8k"
+CRS4DA909,Terminologia Clínica para Estudantes Internacionais e dos EUA,University of Pittsburgh,Beginner,,4.8,CURSO,Terminologia Clínica para Estudantes Internacionais e dos EUA - Iniciante - CURSO. Alunos matriculados: 32k
+CRS3DE3A4,Computação em nuvem,University of Illinois at Urbana-Champaign,Intermediate,,4.4,ESPECIALIZAÇÃO,Cloud Computing — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRS28BD7E,Noções básicas de computação em nuvem (Cloud 101),LearnQuest,Beginner,,4.5,CURSO,Noções básicas de computação em nuvem (Cloud 101) - Iniciante - CURSO. Alunos matriculados: 37k
+CRSB4A54B,Engenharia de nuvem com Google Cloud,Google Cloud,Intermediate,,4.7,CERTIFICADO PROFISSIONAL,Engenharia de nuvem com Google Cloud — Intermediário — CERTIFICADO PROFISSIONAL. Alunos matriculados: 310k
+CRS170136,Habilidades de coaching para gerentes,"University of California, Davis",Intermediate,,4.7,ESPECIALIZAÇÃO,Habilidades de Coaching para Gestores — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 37k
+CRS1ED338,Codifique você mesmo! Uma introdução à programação,The University of Edinburgh,Beginner,,4.7,CURSO,Codifique você mesmo! Uma Introdução à Programação - Iniciante - CURSO. Alunos matriculados: 120k
+CRSF85C64,Habilidades de comunicação para engenheiros,Rice University,Beginner,,4.7,ESPECIALIZAÇÃO,Habilidades de Comunicação para Engenheiros — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 15k
+CRS045CD8,Estratégias de comunicação para uma era virtual,University of Toronto,Beginner,,4.8,CURSO,Estratégias de Comunicação para a Era Virtual — Iniciante — CURSO. Alunos matriculados: 43k
+CRSCC9150,Liderança Compassiva Através da Aprendizagem de Serviço com Jane Goodall e Roots & Shoots,University of Colorado Boulder,Beginner,,4.9,CURSO,"Liderança Compassiva por meio do Aprendizado de Serviço com Jane Goodall e Roots & Shoots — Iniciante — CURSO. Alunos matriculados: 6,4k"
+CRSDC6630,"Habilidades digitais. Ferramentas Office (Microsoft Word, Excel, Power Point)",Universitat Autònoma de Barcelona,Beginner,,4.7,CURSO,"Habilidades digitais. Ferramentas Office (Microsoft Word, Excel, Power Point) — Iniciante — CURSO. Alunos matriculados: 43k"
+CRSC2495D,Estratégia Competitiva e Design Organizacional,Ludwig-Maximilians-Universität München (LMU),Intermediate,,4.7,ESPECIALIZAÇÃO,Estratégia Competitiva e Desenho Organizacional — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 350k
+CRS7B9699,Ciências Sociais Computacionais,"University of California, Davis",Beginner,,4.6,ESPECIALIZAÇÃO,"Ciências Sociais Computacionais — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,8k"
+CRSD50F6E,Pensamento computacional para resolução de problemas,University of Pennsylvania,Beginner,,4.8,CURSO,Pensamento Computacional para Solução de Problemas — Iniciante — CURSO. Alunos matriculados: 33k
+CRS7531C0,Segurança Informática e Gestão de Sistemas,University of Colorado System,Beginner,,4.6,ESPECIALIZAÇÃO,Segurança Informática e Gestão de Sistemas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 27k
+CRSC8C0D6,Gestão de Conflitos,"University of California, Irvine",Beginner,,4.3,ESPECIALIZAÇÃO,Gestão de Conflitos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 66k
+CRS3E5B22,Estimativa de custos de construção e controle de custos,Columbia University,Beginner,,4.7,CURSO,Estimativa de Custos de Construção e Controle de Custos — Iniciante — CURSO. Alunos matriculados: 19k
+CRS281073,Gestão de Construção,Columbia University,Beginner,,4.7,ESPECIALIZAÇÃO,Gestão de Obras — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 61k
+CRS47513A,Gerenciamento de Projetos de Construção,Columbia University,Beginner,,4.8,CURSO,Gerenciamento de Projetos de Construção — Iniciante — CURSO. Alunos matriculados: 43k
+CRSB8E0F2,Cronograma de Construção,Columbia University,Beginner,,4.8,CURSO,Cronograma de Obras — Iniciante — CURSO. Alunos matriculados: 15k
+CRSC414AF,Contabilidade para não contadores,Universidad Nacional Autónoma de México,Beginner,,4.7,CURSO,Contabilidade para não contadores — Iniciante — CURSO. Alunos matriculados: 220k
+CRS9821B4,Estratégia de conteúdo para profissionais,Northwestern University,Beginner,,4.5,ESPECIALIZAÇÃO,Estratégia de Conteúdo para Profissionais — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 27k
+CRSA650BF,Entrega Contínua e DevOps,University of Virginia,Beginner,,4.6,CURSO,Entrega Contínua e DevOps — Iniciante — CURSO. Alunos matriculados: 26k
+CRSCB1517,Controle de Robôs Móveis,Georgia Institute of Technology,Mixed,,4.8,CURSO,Controle de Robôs Móveis — Misto — CURSO. Alunos matriculados: 49k
+CRS6CE916,Redes Neurais Convolucionais,deeplearning.ai,Intermediate,,4.9,CURSO,Redes Neurais Convolucionais - Intermediário - CURSO. Alunos matriculados: 240k
+CRSEED7BB,Redes Neurais Convolucionais no TensorFlow,deeplearning.ai,Intermediate,,4.7,CURSO,Redes Neurais Convolucionais no TensorFlow - Intermediário - CURSO. Alunos matriculados: 46k
+CRS6EC482,Direito Societário e Comercial I: Contratos e Direito do Trabalho,University of Illinois at Urbana-Champaign,Intermediate,,4.8,CURSO,Direito Societário e Comercial I: Contratos e Direito do Trabalho - Intermediário - CURSO. Alunos matriculados: 10k
+CRS6B7D09,Fundamentos de finanças corporativas,IESE Business School,Mixed,,4.8,CURSO,Fundamentos de Finanças Corporativas - Misto - CURSO. Alunos matriculados: 56k
+CRSD88F85,Estratégia Corporativa,UCL School of Management,Beginner,,4.8,CURSO,"Estratégia Corporativa — Iniciante — CURSO. Alunos matriculados: 7,8k"
+CRS5BBC6D,Sustentabilidade Corporativa. Compreendendo e aproveitando a oportunidade estratégica,Università Bocconi,Mixed,,4.6,CURSO,Sustentabilidade Corporativa. Compreendendo e Aproveitando a Oportunidade Estratégica — Mista — CURSO. Alunos matriculados: 10k
+CRS00EC62,"Correção, estilo e variações da língua espanhola",Universitat Autònoma de Barcelona,Beginner,,4.6,CURSO,"Correção, estilo e variações da língua espanhola — Iniciante — CURSO. Alunos matriculados: 75k"
+CRSD04AF5,Custo e Economia na Estratégia de Preços,University of Virginia,Beginner,,4.8,CURSO,Custo e Economia na Estratégia de Preços — Iniciante — CURSO. Alunos matriculados: 15k
+CRS900F31,Custos de negócios,Universidad de Chile,Intermediate,,4.8,CURSO,Custos para Negócios - Intermediário - CURSO. Alunos matriculados: 43k
+CRSE95BED,Curso intensivo em Python,Google,Beginner,,4.8,CURSO,Curso intensivo de Python - Iniciante - CURSO. Alunos matriculados: 81k
+CRS04FCE4,Solução criativa de problemas,University of Minnesota,Mixed,,4.3,CURSO,Resolução Criativa de Problemas - Mista - CURSO. Alunos matriculados: 140k
+CRS0387EC,Escrita Criativa,Wesleyan University,Beginner,,4.6,ESPECIALIZAÇÃO,Escrita Criativa — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 140k
+CRS16A46F,Escrita Criativa: A Arte do Enredo,Wesleyan University,Mixed,,4.7,CURSO,Escrita Criativa: O Ofício do Enredo - Misto - CURSO. Alunos matriculados: 120k
+CRSFBCA2B,"Criatividade, design e inovação: Técnicas e ferramentas",Arizona State University,Beginner,,4.7,ESPECIALIZAÇÃO,"Criatividade, design e inovação: Técnicas e ferramentas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 150k"
+CRS800E82,Cuidados com feridas em ambiente hospitalar,Universidad Nacional Autónoma de México,Intermediate,,4.8,CURSO,Tratamento de feridas em ambiente hospitalar — Intermediário — CURSO. Alunos matriculados: 26k
+CRS99F99B,Cuidados gerais e procedimentos na assistência ao recém-nascido,Universidad de Chile,Intermediate,,4.8,CURSO,Cuidados gerais e procedimentos na assistência ao recém-nascido — Intermediário — CURSO. Alunos matriculados: 22k
+CRS80F8C5,Formação de equipes orientada para a cultura,University of Pennsylvania,Beginner,,4.6,ESPECIALIZAÇÃO,Team Building Orientado à Cultura — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 17k
+CRS324A8B,Curanderismo: cura tradicional com plantas,University of New Mexico,Beginner,,4.6,CURSO,"Curanderismo: Cura Tradicional com Plantas — Iniciante — CURSO. Alunos matriculados: 5,5k"
+CRS94797E,Segmentação e Prospecção de Clientes,Northwestern University,Beginner,,4.7,CURSO,Segmentação e Prospecção de Clientes — Iniciante — CURSO. Alunos matriculados: 18k
+CRS06244F,Cibersegurança,"University of Maryland, College Park",Intermediate,,4.5,ESPECIALIZAÇÃO,Cibersegurança — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 99k
+CRS236835,Cibersegurança e seus dez domínios,University System of Georgia,Beginner,,4.2,CURSO,Cibersegurança e seus dez domínios — Iniciante — CURSO. Alunos matriculados: 140k
+CRSB5290B,Cibersegurança para empresas,University of Colorado System,Beginner,,4.6,ESPECIALIZAÇÃO,Cibersegurança para Empresas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRSF89C3F,Como falar bem em público,Universitat Autònoma de Barcelona,Beginner,,4.8,CURSO,Como falar bem em público — Iniciante — CURSO. Alunos matriculados: 55k
+CRS966A51,Produção e Gestão de Laticínios,The Pennsylvania State University,Mixed,,4.8,CURSO,Produção e Manejo de Laticínios — Mista — CURSO. Alunos matriculados: 23k
+CRSAA6B10,Análise e Interpretação de Dados,Wesleyan University,Beginner,,4.4,ESPECIALIZAÇÃO,Análise e Interpretação de Dados — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 100k
+CRSAB9BA6,Análise de dados e habilidades de apresentação: a abordagem PwC,PwC,Beginner,,4.6,ESPECIALIZAÇÃO,Análise de dados e habilidades de apresentação: a abordagem PwC — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 220k
+CRSF5EF0A,Análise de dados com Python,IBM,Beginner,,4.7,CURSO,Análise de Dados com Python — Iniciante — CURSO. Alunos matriculados: 110k
+CRSF5A499,Análise de dados para Lean Six Sigma,University of Amsterdam,Beginner,,4.8,CURSO,Análise de Dados para Lean Six Sigma — Iniciante — CURSO. Alunos matriculados: 24k
+CRS95D2F1,Coleta e processamento de dados com Python,University of Michigan,Intermediate,,4.7,CURSO,Coleta e Processamento de Dados com Python — Intermediário — CURSO. Alunos matriculados: 19k
+CRS05A57C,Engenharia de dados na versão japonesa do Google Cloud Platform,Google Cloud,Intermediate,,4.4,ESPECIALIZAÇÃO,Engenharia de Dados no Google Cloud Platform Versão Japonesa — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 3k
+CRS755ADA,Engenharia de dados com Google Cloud,Google Cloud,Intermediate,,4.6,CERTIFICADO PROFISSIONAL,Engenharia de Dados com Google Cloud — Intermediário — CERTIFICADO PROFISSIONAL. Alunos matriculados: 120k
+CRS77315E,"Engenharia de dados, Big Data e aprendizado de máquina no GCP",Google Cloud,Intermediate,,4.6,ESPECIALIZAÇÃO,"Engenharia de Dados, Big Data e Machine Learning em GCP — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 120k"
+CRS97C11A,Gerenciamento de dados para pesquisa clínica,Vanderbilt University,Beginner,,4.7,CURSO,Gestão de Dados para Pesquisa Clínica — Iniciante — CURSO. Alunos matriculados: 42k
+CRS951425,Mineração de dados,University of Illinois at Urbana-Champaign,Intermediate,,4.4,ESPECIALIZAÇÃO,Mineração de Dados — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 140k
+CRSC78E2A,Ciência de Dados,Johns Hopkins University,Beginner,,4.5,ESPECIALIZAÇÃO,Ciência de Dados — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 830k
+CRS69D566,Habilidades matemáticas em ciência de dados,Duke University,Beginner,,4.5,CURSO,Habilidades matemáticas em ciência de dados - iniciante - CURSO. Alunos matriculados: 140k
+CRSADDE24,Metodologia de Ciência de Dados,IBM,Beginner,,4.6,CURSO,Metodologia de Ciência de Dados — Iniciante — CURSO. Alunos matriculados: 89k
+CRSF4A549,Ciência de Dados: Fundações usando R,Johns Hopkins University,Beginner,,4.6,ESPECIALIZAÇÃO,Ciência de Dados: Fundamentos usando R — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 740k
+CRS7A6392,Ciência de Dados: Estatística e Aprendizado de Máquina,Johns Hopkins University,Intermediate,,4.4,ESPECIALIZAÇÃO,Ciência de Dados: Estatística e Aprendizado de Máquina — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 210k
+CRS1C71D7,Visualização e comunicação de dados com Tableau,Duke University,Mixed,,4.7,CURSO,Visualização e Comunicação de Dados com Tableau — Misto — CURSO. Alunos matriculados: 130k
+CRS601B5C,Visualização de dados com Excel avançado,PwC,Beginner,,4.8,CURSO,Visualização de Dados com Excel Avançado — Iniciante — CURSO. Alunos matriculados: 60k
+CRS5B7BD1,Visualização de dados com Python,IBM,Intermediate,,4.6,CURSO,Visualização de Dados com Python — Intermediário — CURSO. Alunos matriculados: 66k
+CRS0D98A7,Visualização de dados com Tableau,"University of California, Davis",Beginner,,4.5,ESPECIALIZAÇÃO,Visualização de dados com Tableau — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 96k
+CRSF85718,Armazenamento de dados para inteligência de negócios,University of Colorado System,Advanced,,4.5,ESPECIALIZAÇÃO,Data Warehousing para Business Intelligence — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 140k
+CRSAC9430,Dados e indicadores de saúde na prática de saúde pública,Johns Hopkins University,Beginner,,4.7,CURSO,Dados e Indicadores de Saúde na Prática de Saúde Pública — Iniciante — CURSO. Alunos matriculados: 18k
+CRS6DE25D,Tomada de decisão baseada em dados,PwC,Beginner,,4.6,CURSO,Tomada de decisão baseada em dados - Iniciante - CURSO. Alunos matriculados: 120k
+CRS81510C,Bancos de dados e SQL para ciência de dados,IBM,Beginner,,4.7,CURSO,Bancos de Dados e SQL para Ciência de Dados — Iniciante — CURSO. Alunos matriculados: 110k
+CRS5B8C87,Mindfulness Desmistificando,Universiteit Leiden,Beginner,,4.8,CURSO,Mindfulness Desmistificando - Iniciante - CURSO. Alunos matriculados: 150k
+CRSC07295,Tomada de decisão e cenários,University of Pennsylvania,Mixed,,4.6,CURSO,Tomada de Decisão e Cenários — Misto — CURSO. Alunos matriculados: 31k
+CRS6A68B6,Aprendizado profundo,deeplearning.ai,Intermediate,,4.8,ESPECIALIZAÇÃO,Deep Learning - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 690k
+CRS9BC9A7,Democracia e decisões públicas. Introdução à análise de políticas públicas,Universitat Autònoma de Barcelona,Beginner,,4.8,CURSO,Democracia e decisões públicas. Introdução à análise de políticas públicas — Iniciante — CURSO. Alunos matriculados: 44k
+CRSC78B90,Odontologia 101,University of Michigan,Beginner,,4.7,CURSO,"Odontologia 101 — Iniciante — CURSO. Alunos matriculados: 4,5k"
+CRSB519E8,Dermatologia: Viagem à pele,Novosibirsk State University,Beginner,,4.4,CURSO,"Dermatologia: Viagem à pele — Iniciante — CURSO. Alunos matriculados: 8,2k"
+CRS6D69C1,Design Thinking para Inovação,University of Virginia,Beginner,,4.6,CURSO,Design Thinking para Inovação — Iniciante — CURSO. Alunos matriculados: 240k
+CRS5EBF3D,Design Thinking para o Bem Maior: Inovação no Setor Social,University of Virginia,Beginner,,4.6,CURSO,Design Thinking para o Bem Maior: Inovação no Setor Social — Iniciante — CURSO. Alunos matriculados: 17k
+CRSDB4DF4,Desenho e Interpretação de Ensaios Clínicos,Johns Hopkins University,Mixed,,4.7,CURSO,Desenho e Interpretação de Ensaios Clínicos — Misto — CURSO. Alunos matriculados: 67k
+CRS5280E4,Projete e faça infográficos (curso centrado em projetos),Michigan State University,Mixed,,4.7,CURSO,Projetar e Fazer Infográficos (Curso Centrado em Projetos) - Misto - CURSO. Alunos matriculados: 97k
+CRS650DEF,Estratégia liderada por design: Design thinking para estratégia de negócios e empreendedorismo,The University of Sydney,Intermediate,,4.6,CURSO,Estratégia Liderada por Design: Design thinking para estratégia de negócios e empreendedorismo - Intermediário - CURSO. Alunos matriculados: 19k
+CRS5C001D,Desenvolvimento de APIs com a plataforma de API Apigee do Google Cloud,Google Cloud,Intermediate,,4.6,ESPECIALIZAÇÃO,Desenvolvimento de APIs com a plataforma de API Apigee do Google Cloud — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 16k
+CRS465BD2,Desenvolvendo aplicativos com Google Cloud Platform,Google Cloud,Intermediate,,4.7,ESPECIALIZAÇÃO,Desenvolvimento de Aplicações com Google Cloud Platform — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 300k
+CRSB8ABB7,Desenvolvendo aplicativos com a versão japonesa do Google Cloud Platform,Google Cloud,Intermediate,,4.8,ESPECIALIZAÇÃO,Desenvolvendo Aplicações com Google Cloud Platform Versão Japonesa — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 4k
+CRS6CAA34,Desenvolvendo a Internet das Coisas Industrial,University of Colorado Boulder,Intermediate,,4.6,ESPECIALIZAÇÃO,Desenvolvimento da Internet das Coisas Industrial - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 8k
+CRS4AEDF9,Desenvolvendo sua musicalidade,Berklee College of Music,Mixed,,4.8,CURSO,Desenvolvendo sua musicalidade - Misto - CURSO. Alunos matriculados: 41k
+CRSB2D368,Torne-se um empreendedor de mudança,Ticket for Change,Mixed,,4.7,CURSO,Tornando-se um empreendedor de mudança — Misto — CURSO. Alunos matriculados: 54k
+CRS805511,Estratégia de Publicidade Digital,University of Colorado Boulder,Beginner,,4.4,ESPECIALIZAÇÃO,Estratégia de Publicidade Digital — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 9k
+CRS870E48,Modelos de negócios digitais,Lund University,Beginner,,4.5,CURSO,Modelos de Negócios Digitais — Iniciante — CURSO. Alunos matriculados: 21k
+CRSE13FCA,Tecnologia de fabricação e design digital,University at Buffalo,Beginner,,4.6,ESPECIALIZAÇÃO,Tecnologia de Fabricação e Design Digital - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 37k
+CRS9F48C5,Marketing Digital,University of Illinois at Urbana-Champaign,Beginner,,4.6,ESPECIALIZAÇÃO,Marketing Digital — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 380k
+CRSA1C2C0,Mídia Digital e Estratégias de Marketing,University of Illinois at Urbana-Champaign,Mixed,,4.4,CURSO,Mídia Digital e Estratégias de Marketing - Misto - CURSO. Alunos matriculados: 57k
+CRSB61D2D,Gestão de Produtos Digitais,University of Virginia,Beginner,,4.7,ESPECIALIZAÇÃO,Gestão de Produtos Digitais — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 140k
+CRS8739E2,Gerenciamento de produtos digitais: fundamentos modernos,University of Virginia,Beginner,,4.7,CURSO,Gestão de Produtos Digitais: Fundamentos Modernos — Iniciante — CURSO. Alunos matriculados: 58k
+CRS4DF925,Dino 101: Paleobiologia dos Dinossauros,University of Alberta,Beginner,,4.5,CURSO,Dino 101: Paleobiologia dos Dinossauros — Iniciante — CURSO. Alunos matriculados: 35k
+CRSC7C643,Otimização Discreta,The University of Melbourne,Intermediate,,4.9,CURSO,Otimização Discreta - Intermediário - CURSO. Alunos matriculados: 40k
+CRSBB8D63,Design Instrucional: Aprendizagem Ativa e Pedagogia Digital,Tecnológico de Monterrey,Beginner,,4.6,ESPECIALIZAÇÃO,Design Instrucional: Aprendizagem ativa e pedagogia digital — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 4k
+CRS9EAD09,Desenho e Criação de um Empreendedorismo Social,Pontificia Universidad Católica de Chile,Beginner,,4.9,CURSO,Desenho e Criação de um Empreendedorismo Social — Iniciante — CURSO. Alunos matriculados: 21k
+CRS869C10,"Dividir e conquistar, classificar e pesquisar e algoritmos randomizados",Stanford University,Intermediate,,4.8,CURSO,"Dividir e Conquistar, Classificar e Pesquisar e Algoritmos Randomizados - Intermediário - CURSO. Alunos matriculados: 130k"
+CRS946DEF,Emoção e cognição canina,Duke University,Mixed,,4.6,CURSO,Emoção e Cognição Canina - Mista - CURSO. Alunos matriculados: 150k
+CRSEB246F,Conduzindo os negócios em direção aos Objetivos de Desenvolvimento Sustentável,Erasmus University Rotterdam,Beginner,,4.8,CURSO,"Conduzindo os negócios em direção aos Objetivos de Desenvolvimento Sustentável — Iniciante — CURSO. Alunos matriculados: 5,6k"
+CRS7BFFD2,Comercialização de Medicamentos,University of California San Diego,Beginner,,4.7,CURSO,Comercialização de Medicamentos — Iniciante — CURSO. Alunos matriculados: 17k
+CRSA5AED0,Descoberta de drogas,University of California San Diego,Beginner,,4.6,CURSO,Descoberta de Medicamentos - Iniciante - CURSO. Alunos matriculados: 39k
+CRS586259,Falar em Público Dinâmico,University of Washington,Beginner,,4.7,ESPECIALIZAÇÃO,Falar em Público Dinâmico — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRS130D2B,Fundações EMT,University of Colorado System,Beginner,,4.8,CURSO,"Fundações EMT - Iniciante - CURSO. Alunos matriculados: 7,1k"
+CRS5EC633,Ecologia: Dinâmica e Conservação dos Ecossistemas,American Museum of Natural History,Intermediate,,4.8,CURSO,Ecologia: Dinâmica e Conservação de Ecossistemas - Intermediário - CURSO. Alunos matriculados: 18k
+CRS2290BB,Econometria: Métodos e Aplicações,Erasmus University Rotterdam,Mixed,,4.7,CURSO,Econometria: Métodos e Aplicações — Mista — CURSO. Alunos matriculados: 110k
+CRS69377D,Economia do Dinheiro e do Banco,Columbia University,Mixed,,4.9,CURSO,Economia Monetária e Bancária - Mista - CURSO. Alunos matriculados: 83k
+CRS09BBE8,Serviços Ecossistêmicos: um Método para o Desenvolvimento Sustentável,University of Geneva,Intermediate,,4.7,CURSO,Serviços Ecossistêmicos: um Método para o Desenvolvimento Sustentável — Intermediário — CURSO. Alunos matriculados: 16k
+CRS543B73,Programas eficazes de conformidade,University of Pennsylvania,Mixed,,4.9,CURSO,"Programas de Compliance Eficazes — Misto — CURSO. Alunos matriculados: 3,4k"
+CRS6A9F1E,egiptologia,Universitat Autònoma de Barcelona,Beginner,,4.9,CURSO,Egiptología (Egiptologia) — Iniciante — CURSO. Alunos matriculados: 46k
+CRS1C22B3,O Advogado do Futuro: Legaltech e a Transformação Digital do Direito,Universidad Austral,Beginner,,5.0,CURSO,"O Advogado do Futuro: Legaltech e a Transformação Digital do Direito — Iniciante — CURSO. Alunos matriculados: 1,5k"
+CRSFC5593,Infraestrutura elástica do Google Cloud: escalonamento e automação,Google Cloud,Intermediate,,4.7,CURSO,Infraestrutura elástica do Google Cloud: escalonamento e automação — Intermediário — CURSO. Alunos matriculados: 57k
+CRS5C8F40,Operações e mercados da indústria elétrica,Duke University,Beginner,,4.8,CURSO,Operações e Mercados da Indústria Elétrica — Iniciante — CURSO. Alunos matriculados: 12k
+CRS9616ED,Produção de Música Eletrônica,Berklee College of Music,Intermediate,,4.8,ESPECIALIZAÇÃO,Produção de Música Eletrônica — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRS6512B9,Tecnologias emergentes: de smartphones à IoT e Big Data,Yonsei University,Beginner,,4.6,ESPECIALIZAÇÃO,Tecnologias Emergentes: Dos Smartphones à IoT e ao Big Data — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 17k
+CRS2946EF,"Produção, Distribuição e Segurança de Energia",University at Buffalo,Beginner,,4.7,ESPECIALIZAÇÃO,"Produção, Distribuição e Segurança de Energia — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 37k"
+CRSA50E62,Engenharia de Saúde: Introdução ao Yoga e Fisiologia,New York University,Beginner,,4.8,CURSO,Engenharia de Saúde: Introdução ao Yoga e Fisiologia — Iniciante — CURSO. Alunos matriculados: 14k
+CRS8F3DBF,Gerenciamento de Projetos de Engenharia: Iniciação e Planejamento,Rice University,Beginner,,4.7,CURSO,Gerenciamento de Projetos de Engenharia: Iniciação e Planejamento — Iniciante — CURSO. Alunos matriculados: 23k
+CRS1C3E76,Composição Inglesa I,Duke University,Beginner,,4.6,CURSO,Composição em Inglês I — Iniciante — CURSO. Alunos matriculados: 200 mil
+CRS6B2572,Inglês para Negócios e Empreendedorismo,University of Pennsylvania,Beginner,,4.8,CURSO,Inglês para Negócios e Empreendedorismo — Iniciante — CURSO. Alunos matriculados: 230k
+CRSD416AA,Inglês para Desenvolvimento de Carreira,University of Pennsylvania,Mixed,,4.8,CURSO,Inglês para Desenvolvimento de Carreira — Misto — CURSO. Alunos matriculados: 760k
+CRSECFC28,Inglês para Jornalismo,University of Pennsylvania,Mixed,,4.8,CURSO,Inglês para Jornalismo — Misto — CURSO. Alunos matriculados: 130k
+CRS835475,Inglês para fins de publicação de pesquisa,Moscow Institute of Physics and Technology,Intermediate,,4.6,ESPECIALIZAÇÃO,Inglês para Fins de Publicação de Pesquisa — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 42k
+CRS5F6FA8,"Inglês para Ciências, Tecnologia, Engenharia e Matemática",University of Pennsylvania,Beginner,,4.8,CURSO,"Inglês para Ciências, Tecnologia, Engenharia e Matemática — Iniciante — CURSO. Alunos matriculados: 110k"
+CRSA23953,Arquitetura Corporativa,Peter the Great St. Petersburg Polytechnic University,Beginner,,4.4,CURSO,"Arquitetura Empresarial — Iniciante — CURSO. Alunos matriculados: 2,4k"
+CRS5A7BDA,Finanças Empreendedoras: Estratégia e Inovação,Duke University,Intermediate,,4.5,ESPECIALIZAÇÃO,"Finanças Empreendedoras: Estratégia e Inovação — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 7,9k"
+CRS87FABB,Empreendedorismo,University of Pennsylvania,Beginner,,4.8,ESPECIALIZAÇÃO,Empreendedorismo — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRSDF7BA1,Empreendedorismo 1: Desenvolvendo a oportunidade,University of Pennsylvania,Mixed,,4.8,CURSO,Empreendedorismo 1: Desenvolvendo a Oportunidade — Misto — CURSO. Alunos matriculados: 86k
+CRS1E8999,Empreendedorismo 2: Lançando sua Start-Up,University of Pennsylvania,Mixed,,4.8,CURSO,Empreendedorismo 2: Lançando sua Start-Up — Mista — CURSO. Alunos matriculados: 38k
+CRS0CA2EA,Empreendedorismo 3: Estratégias de Crescimento,University of Pennsylvania,Beginner,,4.7,CURSO,Empreendedorismo 3: Estratégias de Crescimento — Iniciante — CURSO. Alunos matriculados: 31k
+CRSD2E0F0,Estratégia de Empreendedorismo: Da Ideação à Saída,HEC Paris,Beginner,,4.8,CURSO,Estratégia de Empreendedorismo: Da Ideação à Saída — Iniciante — CURSO. Alunos matriculados: 20k
+CRS51FC22,Empreendedorismo: lançando um negócio inovador,"University of Maryland, College Park",Beginner,,4.6,ESPECIALIZAÇÃO,Empreendedorismo: Lançando um Negócio Inovador — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 69k
+CRS5C8761,Epidemias – a dinâmica das doenças infecciosas,The Pennsylvania State University,Mixed,,4.8,CURSO,Epidemias - Dinâmica das Doenças Infecciosas — Mistas — CURSO. Alunos matriculados: 45k
+CRS613154,"Epidemias, Pandemias e Surtos",University of Pittsburgh,Mixed,,4.7,CURSO,"Epidemias, Pandemias e Surtos — Mistos — CURSO. Alunos matriculados: 23k"
+CRS48DBCD,Epidemiologia para Saúde Pública,Imperial College London,Beginner,,4.7,ESPECIALIZAÇÃO,"Epidemiologia para Saúde Pública — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 6,4k"
+CRSDC95F0,Epidemiologia na Prática de Saúde Pública,Johns Hopkins University,Beginner,,4.7,ESPECIALIZAÇÃO,Epidemiologia na Prática de Saúde Pública — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 31k
+CRSB26CCE,Epidemiologia: A Ciência Básica da Saúde Pública,The University of North Carolina at Chapel Hill,Mixed,,4.6,CURSO,Epidemiologia: A Ciência Básica da Saúde Pública — Mista — CURSO. Alunos matriculados: 130k
+CRSD8FE4D,Controle Epigenético da Expressão Gênica,The University of Melbourne,Mixed,,4.8,CURSO,Controle Epigenético da Expressão Gênica — Misto — CURSO. Alunos matriculados: 35k
+CRS72D562,Bem-estar e manejo de equinos,"University of California, Davis",Beginner,,4.8,CURSO,"Bem-Estar e Manejo de Equinos - Iniciante - CURSO. Alunos matriculados: 7,2k"
+CRS446567,Esportes,"University of California, Irvine",Beginner,,4.5,ESPECIALIZAÇÃO,"Esports — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 1,8k"
+CRS82FF05,Ferramentas epidemiológicas essenciais para a prática de saúde pública,Johns Hopkins University,Beginner,,4.7,CURSO,Ferramentas Epidemiológicas Essenciais para a Prática de Saúde Pública — Iniciante — CURSO. Alunos matriculados: 14k
+CRS17A222,Infraestrutura essencial do Google Cloud: serviços principais,Google Cloud,Intermediate,,4.7,CURSO,Infraestrutura essencial do Google Cloud: serviços principais — intermediário — CURSO. Alunos matriculados: 68k
+CRS14E70C,Infraestrutura essencial do Google Cloud: base,Google Cloud,Intermediate,,4.7,CURSO,Infraestrutura essencial do Google Cloud: Básico — Intermediário — CURSO. Alunos matriculados: 83k
+CRS5367B3,Fundamentos em simulações clínicas em todas as profissões de saúde,The George Washington University,Intermediate,,4.8,CURSO,"Fundamentos em Simulações Clínicas nas Profissões de Saúde - Intermediário - CURSO. Alunos matriculados: 4,1k"
+CRS5525A1,Fundamentos de finanças corporativas,The University of Melbourne,Intermediate,,4.6,ESPECIALIZAÇÃO,Fundamentos de Finanças Corporativas - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 54k
+CRS2F3B88,Fundamentos da Saúde Global,Yale University,Mixed,,4.8,CURSO,Fundamentos da Saúde Global - Misto - CURSO. Alunos matriculados: 31k
+CRS5A2E9C,Estatísticas e probabilidade,Universidad Nacional Autónoma de México,Beginner,,4.7,CURSO,Estatística e probabilidade — Iniciante — CURSO. Alunos matriculados: 27k
+CRS58FA66,Avaliação educacional,Universidad Nacional Autónoma de México,Beginner,,4.8,ESPECIALIZAÇÃO,Avaliação educativa — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 13k
+CRSEAD650,"Excel diário, parte 1",University of Colorado Boulder,Beginner,,4.8,CURSO,"Excel Diário, Parte 1 — Iniciante — CURSO. Alunos matriculados: 11k"
+CRS4B06C9,Paternidade cotidiana: o ABC da criação dos filhos,Yale University,Beginner,,4.9,CURSO,Paternidade Diária: O ABC da Criação dos Filhos - Iniciante - CURSO. Alunos matriculados: 86k
+CRSBD0700,Habilidades de Excel para negócios,Macquarie University,Beginner,,4.9,ESPECIALIZAÇÃO,Habilidades de Excel para Negócios — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 240k
+CRS330DC9,Habilidades de Excel para negócios: avançado,Macquarie University,Intermediate,,4.7,CURSO,Habilidades de Excel para Negócios: Avançado - Intermediário - CURSO. Alunos matriculados: 39k
+CRSFC0402,Habilidades de Excel para negócios: fundamentos,Macquarie University,Beginner,,4.9,CURSO,Habilidades de Excel para Negócios: Fundamentos - Iniciante - CURSO. Alunos matriculados: 200 mil
+CRS52A21B,Habilidades de Excel para Negócios: Intermediário I,Macquarie University,Intermediate,,4.9,CURSO,Habilidades de Excel para Negócios: Intermediário I — Intermediário — CURSO. Alunos matriculados: 76k
+CRS6A2BAB,Habilidades de Excel para Negócios: Intermediário II,Macquarie University,Intermediate,,4.8,CURSO,Habilidades de Excel para Negócios: Intermediário II — Intermediário — CURSO. Alunos matriculados: 39k
+CRSDFB6D4,Excel para MySQL: técnicas analíticas para negócios,Duke University,Beginner,,4.6,ESPECIALIZAÇÃO,Excel para MySQL: Técnicas Analíticas para Negócios — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 490k
+CRSA5635E,Excel/VBA para solução criativa de problemas,University of Colorado Boulder,Beginner,,4.8,ESPECIALIZAÇÃO,Excel/VBA para solução criativa de problemas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 56k
+CRSEDBC95,"Excel/VBA para solução criativa de problemas, parte 1",University of Colorado Boulder,Beginner,,4.8,CURSO,"Excel/VBA para solução criativa de problemas, Parte 1 - Iniciante - CURSO. Alunos matriculados: 54k"
+CRSE466BE,Ciência de Dados Executiva,Johns Hopkins University,Beginner,,4.5,ESPECIALIZAÇÃO,Executive Data Science — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 170k
+CRS2E161C,Explorando Energia Sustentável,Pontificia Universidad Católica de Chile,Beginner,,4.8,CURSO,Explorando Energia Sustentável — Iniciante — CURSO. Alunos matriculados: 28k
+CRSE147AF,Moda como Design,The Museum of Modern Art,Beginner,,4.8,CURSO,Moda como Design — Iniciante — CURSO. Alunos matriculados: 180k
+CRS205593,Feminismo e Justiça Social,"University of California, Santa Cruz",Beginner,,4.8,CURSO,Feminismo e Justiça Social — Iniciante — CURSO. Alunos matriculados: 18k
+CRS273892,Lei e Política FinTech,Duke University,Beginner,,4.8,CURSO,"Lei e Política FinTech - Iniciante - CURSO. Alunos matriculados: 9,7k"
+CRS9CF81F,FinTech: Transformação e Regulamentação da Indústria Financeira,The Hong Kong University of Science and Technology,Beginner,,4.6,ESPECIALIZAÇÃO,FinTech: Transformação e Regulamentação da Indústria Financeira - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 13k
+CRS1B8185,"FinTech: Fundações, Pagamentos e Regulamentações",University of Pennsylvania,Beginner,,4.7,CURSO,"FinTech: Fundações, Pagamentos e Regulamentações - Iniciante - CURSO. Alunos matriculados: 12k"
+CRSD8751A,Modelagem Financeira e Quantitativa para Analistas,University of Pennsylvania,Beginner,,4.5,ESPECIALIZAÇÃO,Modelagem Financeira e Quantitativa para Analistas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 260k
+CRSFA0398,Finanças para profissionais não financeiros,Rice University,Beginner,,4.8,CURSO,Finanças para Profissionais Não Financeiros — Iniciante — CURSO. Alunos matriculados: 69k
+CRS76D38B,Finanças para Gestores Não Financeiros,Emory University,Intermediate,,4.4,CURSO,Finanças para Gestores Não Financeiros — Intermediário — CURSO. Alunos matriculados: 12k
+CRS6717C1,Fundamentos de contabilidade financeira,University of Virginia,Beginner,,4.8,CURSO,Fundamentos de Contabilidade Financeira — Iniciante — CURSO. Alunos matriculados: 65k
+CRS148475,Perspicácia financeira para gerentes não financeiros,University of Pennsylvania,Beginner,,4.5,CURSO,Perspicácia Financeira para Gestores Não Financeiros - Iniciante - CURSO. Alunos matriculados: 10k
+CRS841A05,Engenharia Financeira e Gestão de Riscos Parte I,Columbia University,Mixed,,4.6,CURSO,Engenharia Financeira e Gestão de Riscos Parte I — Mista — CURSO. Alunos matriculados: 100k
+CRS3CF2F0,Gestão Financeira,University of Illinois at Urbana-Champaign,Intermediate,,4.7,ESPECIALIZAÇÃO,Gestão Financeira – Intermediário – ESPECIALIZAÇÃO. Alunos matriculados: 76k
+CRS7F755A,Mercados Financeiros,Yale University,Beginner,,4.8,CURSO,Mercados Financeiros — Iniciante — CURSO. Alunos matriculados: 470k
+CRS1D233C,Mercados Financeiros e Estratégia de Investimento,Indian School of Business,Beginner,,4.5,ESPECIALIZAÇÃO,Mercados Financeiros e Estratégia de Investimento — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 60k
+CRSF8CC93,Relatórios Financeiros,University of Illinois at Urbana-Champaign,Intermediate,,4.8,ESPECIALIZAÇÃO,Relatórios Financeiros — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 12k
+CRS6B25DF,Inovações em tecnologia financeira (Fintech),University of Michigan,Beginner,,4.7,ESPECIALIZAÇÃO,"Inovações em Tecnologia Financeira (Fintech) — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 6,5k"
+CRSBF2E9D,Financiamento e Investimento em Infraestrutura,Università Bocconi,Mixed,,4.8,CURSO,Financiamento e Investimento em Infraestrutura — Misto — CURSO. Alunos matriculados: 24k
+CRS46654D,Finanças corporativas,Universidad Nacional Autónoma de México,Intermediate,,4.6,ESPECIALIZAÇÃO,Finanzas corporativas — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 30k
+CRS793AB6,Finanças pessoais,Universidad Nacional Autónoma de México,Mixed,,4.8,CURSO,Finanzas personales — Misto — CURSO. Alunos matriculados: 310k
+CRS05CA59,Encontrando propósito e significado na vida: vivendo para o que é mais importante,University of Michigan,Beginner,,4.7,CURSO,Encontrando propósito e significado na vida: vivendo para o que é mais importante - Iniciante - CURSO. Alunos matriculados: 36k
+CRS779CAC,Fintech: Fundamentos e Aplicações da Tecnologia Financeira,University of Pennsylvania,Beginner,,4.6,ESPECIALIZAÇÃO,Fintech: Fundamentos e Aplicações de Tecnologia Financeira — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 20k
+CRS64F60F,Primeiro Passo Coreano,Yonsei University,Beginner,,4.9,CURSO,Primeiro Passo Coreano — Iniciante — CURSO. Alunos matriculados: 400k
+CRS6F87B4,Gestão de Alimentos e Bebidas,Università Bocconi,Mixed,,4.8,CURSO,Gestão de Alimentos e Bebidas - Mista - CURSO. Alunos matriculados: 57k
+CRS53D8C5,Exame forense de contabilidade e fraude,West Virginia University,Mixed,,4.7,CURSO,Perícia Contábil e Fraude Forense — Mista — CURSO. Alunos matriculados: 42k
+CRS21FD46,Formulação e avaliação de projetos complexos,Universidad de los Andes,Intermediate,,4.9,CURSO,"Formulação e avaliação de projetos complexos — Intermediário — CURSO. Alunos matriculados: 4,4k"
+CRS1FD15C,Financiamento Fundamental para Tomada de Decisões Estratégicas,University of Michigan,Beginner,,4.8,ESPECIALIZAÇÃO,Finanças Fundamentais para Tomada de Decisões Estratégicas - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRS350596,Fundamentos da Estratégia Empresarial,University of Virginia,Beginner,,4.8,CURSO,Fundamentos da Estratégia Empresarial - Iniciante - CURSO. Alunos matriculados: 63k
+CRSDDEDFE,Fundamentos da Liderança Diária,University of Illinois at Urbana-Champaign,Mixed,,4.8,CURSO,Fundamentos da Liderança Diária - Misto - CURSO. Alunos matriculados: 62k
+CRS94CEDE,Fundamentos da Saúde Global,Johns Hopkins University,Beginner,,4.7,ESPECIALIZAÇÃO,Fundamentos da Saúde Global — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 31k
+CRS6A47A2,Fundamentos da Gestão,IESE Business School,Beginner,,4.8,ESPECIALIZAÇÃO,Fundamentos de Gestão — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 64k
+CRSB3CD17,Fundamentos da análise de marketing,Emory University,Intermediate,,4.2,ESPECIALIZAÇÃO,Fundamentos de Marketing Analytics - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 27k
+CRS4B9BFD,Fundamentos da Psicologia Positiva,University of Pennsylvania,Beginner,,4.8,ESPECIALIZAÇÃO,Fundamentos da Psicologia Positiva — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 89k
+CRS9C448E,Fundamentos da Prática de Saúde Pública,Imperial College London,Beginner,,4.8,ESPECIALIZAÇÃO,"Fundamentos da Prática de Saúde Pública — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 3,2k"
+CRS5EFD9B,Dos dados aos insights com o Google Cloud Platform,Google Cloud,Beginner,,4.6,ESPECIALIZAÇÃO,De Dados a Insights com Google Cloud Platform — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 26k
+CRS29724F,Do Big Bang à Energia Escura,The University of Tokyo,Beginner,,4.8,CURSO,Do Big Bang à Energia Escura — Iniciante — CURSO. Alunos matriculados: 52k
+CRS9D14D7,Desenvolvimento Front-End Web com React,The Hong Kong University of Science and Technology,Intermediate,,4.7,CURSO,Desenvolvimento Web Front-End com React — Intermediário — CURSO. Alunos matriculados: 45k
+CRS87078F,Estruturas e ferramentas de interface da Web front-end: Bootstrap 4,The Hong Kong University of Science and Technology,Intermediate,,4.8,CURSO,Estruturas e ferramentas de interface da Web front-end: Bootstrap 4 - Intermediário - CURSO. Alunos matriculados: 89k
+CRSAE780F,Desenvolvimento Full Stack Web e Aplicativos Móveis Multiplataforma,The Hong Kong University of Science and Technology,Intermediate,,4.7,ESPECIALIZAÇÃO,Desenvolvimento Full Stack Web e Aplicativos Móveis Multiplataforma — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 150k
+CRSF3C3F8,Desenvolvimento Web Full Stack com React,The Hong Kong University of Science and Technology,Intermediate,,4.7,ESPECIALIZAÇÃO,Desenvolvimento Web Full-Stack com React — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 140k
+CRSA7D1D3,Princípios de programação funcional em Scala,École Polytechnique Fédérale de Lausanne,Intermediate,,4.8,CURSO,Princípios de Programação Funcional em Scala — Intermediário — CURSO. Alunos matriculados: 170k
+CRSFDF38E,Programação Funcional em Scala,École Polytechnique Fédérale de Lausanne,Intermediate,,4.7,ESPECIALIZAÇÃO,Programação Funcional em Scala — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 220k
+CRS4756A9,Neurociência Fundamental para Neuroimagem,Johns Hopkins University,Beginner,,4.6,CURSO,Neurociência Fundamental para Neuroimagem - Iniciante - CURSO. Alunos matriculados: 30k
+CRSA19899,Fundamentos de Contabilidade,University of Illinois at Urbana-Champaign,Beginner,,4.6,ESPECIALIZAÇÃO,Fundamentos de Contabilidade — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 39k
+CRS724EAD,Fundamentos de Computação,Rice University,Beginner,,4.8,ESPECIALIZAÇÃO,Fundamentos de Computação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 200 mil
+CRS8210A6,Revisão do exame de fundamentos de engenharia,Georgia Institute of Technology,Mixed,,4.7,CURSO,Revisão do Exame de Fundamentos de Engenharia - Misto - CURSO. Alunos matriculados: 49k
+CRSE5360D,Fundamentos de SIG,"University of California, Davis",Beginner,,4.8,CURSO,Fundamentos de GIS — Iniciante — CURSO. Alunos matriculados: 86k
+CRSBDF3EB,Fundamentos de Design Gráfico,California Institute of the Arts,Beginner,,4.8,CURSO,Fundamentos de Design Gráfico — Iniciante — CURSO. Alunos matriculados: 290k
+CRS24CC27,Fundamentos de Imunologia,Rice University,Intermediate,,4.7,ESPECIALIZAÇÃO,Fundamentos de Imunologia - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 20k
+CRSA30B67,Fundamentos de Imunologia: Imunidade Inata e Função das Células B,Rice University,Intermediate,,4.7,CURSO,Fundamentos de Imunologia: Imunidade Inata e Função das Células B - Intermediário - CURSO. Alunos matriculados: 18k
+CRS3673F4,Fundamentos da Teoria Musical,The University of Edinburgh,Beginner,,4.6,CURSO,Fundamentos de Teoria Musical — Iniciante — CURSO. Alunos matriculados: 180k
+CRS6B2BAE,Fundamentos de planejamento e gerenciamento de projetos,University of Virginia,Beginner,,4.7,CURSO,Fundamentos de Planejamento e Gerenciamento de Projetos — Iniciante — CURSO. Alunos matriculados: 120k
+CRSF3D0AA,Fundamentos da Modelagem Quantitativa,University of Pennsylvania,Mixed,,4.6,CURSO,Fundamentos de Modelagem Quantitativa — Mista — CURSO. Alunos matriculados: 110k
+CRS08BDF5,Fundamentos da aprendizagem por reforço,University of Alberta,Intermediate,,4.8,CURSO,Fundamentos da Aprendizagem por Reforço - Intermediário - CURSO. Alunos matriculados: 22k
+CRS82BA5A,Fundamentos de visualização com Tableau,"University of California, Davis",Beginner,,4.5,CURSO,Fundamentos de visualização com Tableau — Iniciante — CURSO. Alunos matriculados: 81k
+CRS431D22,Fundamentos de negócios,University of Pennsylvania,Beginner,,4.6,ESPECIALIZAÇÃO,Fundamentos Empresariales — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 25k
+CRSA5D1B0,Fundamentos Estratégicos de Negócios,Universidad Nacional Autónoma de México,Beginner,,4.6,ESPECIALIZAÇÃO,Fundamentos Estratégicos de Negócios — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 56k
+CRS853479,Fundamentos do Excel para negócios,Universidad Austral,Beginner,,4.7,CURSO,Fundamentos de Excel para Negocios — Beginner — COURSE. Students enrolled: 150k
+CRSC16C1A,Fundamentos de finanças empresariais,Universidad de los Andes,Beginner,,4.8,CURSO,Fundamentos de Finanças Empresariais - Iniciante - CURSO. Alunos matriculados: 110k
+CRSE49807,Fundamentos da escrita,Tecnológico de Monterrey,Beginner,,4.6,CURSO,Fundamentos da escrita — Iniciante — CURSO. Alunos matriculados: 47k
+CRS66ADA9,Angariação de Fundos e Desenvolvimento,"University of California, Davis",Beginner,,4.6,ESPECIALIZAÇÃO,"Captação de Recursos e Desenvolvimento — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 4,9k"
+CRS4875B8,Pensamento Futuro,Institute for the Future,Beginner,,4.8,ESPECIALIZAÇÃO,"Pensamento Futuro - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 9,4k"
+CRS4376D5,Administração do G Suite,Google Cloud,Beginner,,4.7,ESPECIALIZAÇÃO,Administração G Suite — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 10k
+CRSA8F251,"GIS, mapeamento e análise espacial",University of Toronto,Beginner,,4.8,ESPECIALIZAÇÃO,"SIG, Mapeamento e Análise Espacial — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 140k"
+CRS05CEC7,Design e Desenvolvimento de Jogos,Michigan State University,Intermediate,,4.7,ESPECIALIZAÇÃO,Design e Desenvolvimento de Jogos — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 100k
+CRS546BC5,Teoria dos Jogos,Stanford University,Beginner,,4.6,CURSO,Teoria dos Jogos — Iniciante — CURSO. Alunos matriculados: 260k
+CRS36673F,Gamificação,University of Pennsylvania,Mixed,,4.8,CURSO,Gamificação — Mista — CURSO. Alunos matriculados: 110k
+CRS85CE00,Gênero e Sexualidade: Diversidade e Inclusão no Local de Trabalho,University of Pittsburgh,Beginner,,4.7,CURSO,Gênero e Sexualidade: Diversidade e Inclusão no Ambiente de Trabalho — Iniciante — CURSO. Alunos matriculados: 14k
+CRSFCCA91,Ciência de Dados Genômicos,Johns Hopkins University,Intermediate,,4.4,ESPECIALIZAÇÃO,Ciência de Dados Genômicos - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 80k
+CRS1A98BC,Sistemas de Informação Geográfica (SIG),"University of California, Davis",Beginner,,4.8,ESPECIALIZAÇÃO,Sistemas de Informação Geográfica (SIG) — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 97k
+CRSA82BF3,Geopolítica da Europa,Sciences Po,Mixed,,4.3,CURSO,Geopolítica da Europa — Mista — CURSO. Alunos matriculados: 19k
+CRS88DB29,Geopolítica e governação global: riscos e oportunidades,ESADE Business and Law School,Mixed,,4.8,CURSO,Geopolítica e governança global: riscos e oportunidades — Misto — CURSO. Alunos matriculados: 34k
+CRS6A5E49,Gerenciando organizações eficazes,Pontificia Universidad Católica de Chile,Mixed,,4.7,CURSO,Gestão de organizações eficazes — Mista — CURSO. Alunos matriculados: 47k
+CRSC04548,Seja interativo: ensino prático com tecnologia,Bloomsbury Learning Exchange,Beginner,,4.7,CURSO,Seja Interativo: Ensino Prático com Tecnologia — Iniciante — CURSO. Alunos matriculados: 14k
+CRSF97DD8,Introdução à teoria musical,Michigan State University,Beginner,,4.5,CURSO,Introdução à Teoria Musical - Iniciante - CURSO. Alunos matriculados: 59k
+CRSE85BDA,Conceitos básicos do AWS Machine Learning,Amazon Web Services,Intermediate,,4.5,CURSO,Conceitos básicos do AWS Machine Learning — Intermediário — CURSO. Alunos matriculados: 73k
+CRSBF45AE,Primeiros passos com Go,"University of California, Irvine",Intermediate,,4.6,CURSO,Introdução ao Go - Intermediário - CURSO. Alunos matriculados: 59k
+CRSECD182,Primeiros passos com o Google Kubernetes Engine,Google Cloud,Intermediate,,4.5,CURSO,Primeiros passos com o Google Kubernetes Engine — Intermediário — CURSO. Alunos matriculados: 75k
+CRSE2D469,Primeiros passos com o Planilhas Google,Google Cloud,Beginner,,4.6,CURSO,Primeiros passos com o Planilhas Google - Iniciante - CURSO. Alunos matriculados: 18k
+CRSCC8CDD,Introdução à programação SAS,SAS,Beginner,,4.9,CURSO,Introdução à programação SAS - Iniciante - CURSO. Alunos matriculados: 22k
+CRS358B12,Diplomacia Global – Diplomacia no Mundo Moderno,SOAS University of London,Mixed,,4.6,CURSO,Diplomacia Global – Diplomacia no Mundo Moderno — Mista — CURSO. Alunos matriculados: 79k
+CRSE5209A,Diplomacia Global: as Nações Unidas no Mundo,SOAS University of London,Beginner,,4.7,CURSO,Diplomacia Global: as Nações Unidas no Mundo — Iniciante — CURSO. Alunos matriculados: 29k
+CRSD63D6C,Política Global de Energia e Clima,SOAS University of London,Beginner,,4.5,CURSO,Política Global de Energia e Clima - Iniciante - CURSO. Alunos matriculados: 10k
+CRS8D3965,Gestão Ambiental Global,Technical University of Denmark (DTU),Intermediate,,4.6,CURSO,Gestão Ambiental Global - Intermediário - CURSO. Alunos matriculados: 22k
+CRS562711,Mercados e instrumentos financeiros globais,Rice University,Mixed,,4.6,CURSO,Mercados e Instrumentos Financeiros Globais — Misto — CURSO. Alunos matriculados: 37k
+CRS1627D6,Soluções de financiamento global (por EDHEC e Société Générale),EDHEC Business School,Intermediate,,4.6,CURSO,"Soluções de Financiamento Global (por EDHEC e Société Générale) — Intermediário — CURSO. Alunos matriculados: 3,6k"
+CRSA17015,Tendências Globais para Negócios e Sociedade,University of Pennsylvania,Mixed,,4.8,CURSO,"Tendências Globais para Negócios e Sociedade — Mistas — CURSO. Alunos matriculados: 7,6k"
+CRSD28250,"Globalização, crescimento económico e estabilidade",IE Business School,Intermediate,,4.8,ESPECIALIZAÇÃO,"Globalização, Crescimento Económico e Estabilidade — Intermédio — ESPECIALIZAÇÃO. Alunos matriculados: 44k"
+CRSB57066,Bom com palavras: escrita e edição,University of Michigan,Beginner,,4.6,ESPECIALIZAÇÃO,"Bom com Palavras: Redação e Edição — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 3,8k"
+CRSA3193F,Fundamentos de big data e aprendizado de máquina do Google Cloud Platform,Google Cloud,Intermediate,,4.6,CURSO,Fundamentos de big data e aprendizado de máquina do Google Cloud Platform - Intermediário - CURSO. Alunos matriculados: 120k
+CRSDA40A8,Fundamentos do Google Cloud Platform para profissionais da AWS,Google Cloud,Intermediate,,4.7,CURSO,Fundamentos do Google Cloud Platform para profissionais da AWS - Intermediário - CURSO. Alunos matriculados: 36k
+CRS241220,Automação de TI do Google com Python,Google,Beginner,,4.7,CERTIFICADO PROFISSIONAL,Google IT Automation com Python — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 93k
+CRSC25A1B,Suporte de TI do Google,Google,Beginner,,4.8,CERTIFICADO PROFISSIONAL,Suporte de TI do Google — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 350k
+CRS9C2985,Gramática e pontuação,"University of California, Irvine",Mixed,,4.7,CURSO,Gramática e Pontuação — Mista — CURSO. Alunos matriculados: 430k
+CRSCED300,Elementos de design gráfico para não designers,University of Colorado Boulder,Beginner,,4.7,ESPECIALIZAÇÃO,Elementos de Design Gráfico para Não Designers — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 10k
+CRS9D1A59,Mitologia Grega e Romana,University of Pennsylvania,Mixed,,4.8,CURSO,Mitologia Grega e Romana — Mista — CURSO. Alunos matriculados: 260k
+CRSBA01A0,Tornando a Economia mais Verde: Cidades Sustentáveis,Lund University,Beginner,,4.6,CURSO,Tornando a Economia mais Verde: Cidades Sustentáveis ​​— Iniciante — CURSO. Alunos matriculados: 56k
+CRS7FE566,Guitarra para iniciantes,Berklee College of Music,Mixed,,4.8,CURSO,Guitarra para Iniciantes — Mista — CURSO. Alunos matriculados: 210k
+CRS0C58D1,Verificação intestinal: explorando seu microbioma,University of California San Diego,Mixed,,4.7,CURSO,Verificação intestinal: explorando seu microbioma - misto - CURSO. Alunos matriculados: 62k
+CRS91E670,"HTML, CSS e Javascript para desenvolvedores web",Johns Hopkins University,Mixed,,4.8,CURSO,"HTML, CSS e Javascript para desenvolvedores Web - Misto - CURSO. Alunos matriculados: 240k"
+CRS8C4EC9,Habilidades de gestão,Universidad Nacional Autónoma de México,Beginner,,4.7,ESPECIALIZAÇÃO,Habilidades Gerenciales — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 43k
+CRS203BED,Rumo a uma prática construtivista na sala de aula,Pontificia Universidad Católica de Chile,Mixed,,4.8,CURSO,Rumo a uma prática construtivista na sala de aula — Mista — CURSO. Alunos matriculados: 62k
+CRSA7BECD,Linguagens de descrição de hardware para design de FPGA,University of Colorado Boulder,Intermediate,,4.2,CURSO,"Linguagens de descrição de hardware para design de FPGA - Intermediário - CURSO. Alunos matriculados: 7,4k"
+CRSD35C23,Curando com as Artes,University of Florida,Mixed,,4.6,CURSO,Cura com as Artes — Misto — CURSO. Alunos matriculados: 39k
+CRS801682,Informática em Saúde,Johns Hopkins University,Beginner,,4.5,ESPECIALIZAÇÃO,"Informática em Saúde — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 8,1k"
+CRS94CD6B,Alfabetização em informações de saúde para análise de dados,"University of California, Davis",Intermediate,,4.5,ESPECIALIZAÇÃO,"Alfabetização em Informação em Saúde para Análise de Dados - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 5,4k"
+CRS02E22C,Lei de Saúde,University of Pennsylvania,Intermediate,,4.7,ESPECIALIZAÇÃO,"Direito Sanitário – Intermediário – ESPECIALIZAÇÃO. Alunos matriculados: 1,7k"
+CRS1AF3BC,Mercado de saúde,University of Minnesota,Beginner,,4.4,ESPECIALIZAÇÃO,Healthcare Marketplace — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 36k
+CRSF04674,Operações de organizações de saúde,Rutgers the State University of New Jersey,Beginner,,4.6,ESPECIALIZAÇÃO,"Operações de Organização de Saúde — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,5k"
+CRS881A12,"Colaboração de alto desempenho: liderança, trabalho em equipe e negociação",Northwestern University,Mixed,,4.8,CURSO,"Colaboração de Alto Desempenho: Liderança, Trabalho em Equipe e Negociação — Mista — CURSO. Alunos matriculados: 46k"
+CRS707EDD,Segurança Interna e Cibersegurança,University of Colorado System,Beginner,,4.7,ESPECIALIZAÇÃO,"Segurança Interna e Cibersegurança — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,5k"
+CRSC33190,"Gestão Hoteleira: Gestão de Distribuição, Receita e Demanda",ESSEC Business School,Beginner,,4.6,ESPECIALIZAÇÃO,"Gestão Hoteleira: Gestão de Distribuição, Receita e Demanda — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 28k"
+CRSD182CB,Como as coisas funcionam: uma introdução à física,University of Virginia,Intermediate,,4.8,CURSO,Como as coisas funcionam: uma introdução à física - intermediário - CURSO. Alunos matriculados: 170k
+CRS15A35B,Como criar um site em um fim de semana! (Curso Centrado em Projeto),The State University of New York,Mixed,,3.3,CURSO,Como criar um site em um fim de semana! (Curso Centrado em Projeto) — Misto — CURSO. Alunos matriculados: 140k
+CRSEF5520,Como iniciar seu próprio negócio,Michigan State University,Beginner,,4.1,ESPECIALIZAÇÃO,Como Começar Seu Próprio Negócio — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 34k
+CRS24667C,Gestão de Recursos Humanos: RH para Gestores de Pessoas,University of Minnesota,Beginner,,4.7,ESPECIALIZAÇÃO,Gestão de Recursos Humanos: RH para Gestores de Pessoas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 98k
+CRS7367B8,Engenharia de IA da IBM,IBM,Intermediate,,4.6,CERTIFICADO PROFISSIONAL,IBM AI Engineering - Intermediário - CERTIFICADO PROFISSIONAL. Alunos matriculados: 140k
+CRS0B4882,Fluxo de trabalho empresarial da IBM AI,IBM,Advanced,,4.4,ESPECIALIZAÇÃO,"IBM AI Enterprise Workflow — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 3,5k"
+CRSC353FD,IA aplicada IBM,IBM,Beginner,,4.6,CERTIFICADO PROFISSIONAL,IBM Applied AI — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 220k
+CRSA9350B,Certificado Profissional IBM Customer Engagement Specialist,IBM,Beginner,,4.8,CURSO,"Certificado Profissional IBM Customer Engagement Specialist — Iniciante — CURSO. Alunos matriculados: 3,3k"
+CRS094DBE,Ciência de Dados IBM,IBM,Beginner,,4.6,CERTIFICADO PROFISSIONAL,IBM Data Science — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 480k
+CRS223312,Fundamentos de TI para segurança cibernética,IBM,Beginner,,4.5,ESPECIALIZAÇÃO,Fundamentos de TI para Segurança Cibernética — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 35k
+CRSECF479,Segurança de TI: Defesa contra as artes obscuras digitais,Google,Beginner,,4.8,CURSO,Segurança de TI: Defesa contra as artes obscuras digitais — Iniciante — CURSO. Alunos matriculados: 62k
+CRSD675E4,"Identificação, monitoramento e análise de riscos e resposta e recuperação de incidentes",(ISC)²,Beginner,,4.9,CURSO,"Identificando, Monitorando e Analisando Riscos e Resposta e Recuperação de Incidentes - Iniciante - CURSO. Alunos matriculados: 1,7k"
+CRS3BB7F9,Implementação do mix de marketing,IE Business School,Beginner,,4.7,ESPECIALIZAÇÃO,Implementação do Marketing Mix — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRSA5D1E0,Implementando RPA com Automação Cognitiva e Análise,Automation Anywhere,Beginner,,4.6,ESPECIALIZAÇÃO,"Implementando RPA com Automação Cognitiva e Analytics — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 2,2k"
+CRS5D8B0C,Melhore suas habilidades de comunicação em inglês,Georgia Institute of Technology,Beginner,,4.7,ESPECIALIZAÇÃO,Melhore suas habilidades de comunicação em inglês — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 610k
+CRS9786B8,"Melhorando Redes Neurais Profundas: Ajuste, Regularização e Otimização de Hiperparâmetros",deeplearning.ai,Beginner,,4.9,CURSO,"Melhorando Redes Neurais Profundas: Ajuste, Regularização e Otimização de Hiperparâmetros - Iniciante - CURSO. Alunos matriculados: 270k"
+CRSB1F930,Melhorando a liderança e a governança em organizações sem fins lucrativos,Luther College at the University of Regina,Beginner,,4.4,ESPECIALIZAÇÃO,Melhorando a Liderança e Governança em Organizações Sem Fins Lucrativos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 18k
+CRS4B13DE,No estúdio: pintura abstrata do pós-guerra,The Museum of Modern Art,Beginner,,4.9,CURSO,No Estúdio: Pintura Abstrata Pós-Guerra — Iniciante — CURSO. Alunos matriculados: 79k
+CRS11E501,Canadá Indígena,University of Alberta,Mixed,,4.8,CURSO,Canadá Indígena - Misto - CURSO. Alunos matriculados: 51k
+CRS8927A8,IoT industrial no Google Cloud Platform,Google Cloud,Beginner,,4.5,CURSO,IoT Industrial no Google Cloud Platform — Iniciante — CURSO. Alunos matriculados: 34k
+CRS1154B1,Modelagem de doenças infecciosas,Imperial College London,Intermediate,,5.0,ESPECIALIZAÇÃO,"Modelagem de Doenças Infecciosas - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 1,6k"
+CRS5D5D97,Estratégia de marketing influenciador,Rutgers the State University of New Jersey,Intermediate,,4.4,CURSO,Estratégia de Marketing de Influenciador - Intermediário - CURSO. Alunos matriculados: 12k
+CRSC9DB57,"Influenciando: Narrativa, Gestão de Mudanças e Governança",Macquarie University,Beginner,,4.8,ESPECIALIZAÇÃO,"Influenciando: Storytelling, Gestão de Mudanças e Governança — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 22k"
+CRS8DCA94,Segurança da Informação: Contexto e Introdução,"Royal Holloway, University of London",Beginner,,4.6,CURSO,Segurança da Informação: Contexto e Introdução — Iniciante — CURSO. Alunos matriculados: 32k
+CRSE48CC1,Visualização de informações,New York University,Beginner,,4.6,ESPECIALIZAÇÃO,Visualização de Informação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 10k
+CRS0A5068,Sistemas de Informação,University of Minnesota,Beginner,,4.7,ESPECIALIZAÇÃO,Sistemas de Informação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 16k
+CRS006FFE,Iniciando e planejando projetos,"University of California, Irvine",Mixed,,4.7,CURSO,Iniciação e Planejamento de Projetos — Misto — CURSO. Alunos matriculados: 180k
+CRS8374BF,Gestão da Inovação,Erasmus University Rotterdam,Beginner,,4.6,CURSO,Gestão da Inovação — Iniciante — CURSO. Alunos matriculados: 40k
+CRSBC9B8B,"Inovação através do design: pensar, fazer, quebrar, repetir",The University of Sydney,Beginner,,4.8,CURSO,"Inovação através do Design: Pense, Faça, Quebre, Repita — Iniciante — CURSO. Alunos matriculados: 10k"
+CRSBC86BF,Inovação: da criatividade ao empreendedorismo,University of Illinois at Urbana-Champaign,Beginner,,4.8,ESPECIALIZAÇÃO,Inovação: Da Criatividade ao Empreendedorismo — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 25k
+CRSB3258D,Liderança inspiradora: liderando com bom senso,HEC Paris,Beginner,,4.5,ESPECIALIZAÇÃO,Liderança Inspiradora: Liderando com Senso — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 72k
+CRS8EDF33,Liderança Inspirada,Case Western Reserve University,Intermediate,,4.7,ESPECIALIZAÇÃO,Liderança Inspirada — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 97k
+CRSD56790,Inspirando e motivando indivíduos,University of Michigan,Mixed,,4.8,CURSO,Indivíduos Inspiradores e Motivadores - Misto - CURSO. Alunos matriculados: 85k
+CRSDB0822,Fundamentos e aplicações do design instrucional,University of Illinois at Urbana-Champaign,Mixed,,4.2,CURSO,Fundamentos e Aplicações do Design Instrucional - Misto - CURSO. Alunos matriculados: 12k
+CRS892FB2,Métodos Instrucionais na Educação das Profissões da Saúde,University of Michigan,Intermediate,,4.6,CURSO,"Métodos Instrucionais na Educação das Profissões da Saúde - Intermediário - CURSO. Alunos matriculados: 9,7k"
+CRSF3DFF5,Saúde e Medicina Integrativa,University of Minnesota,Beginner,,4.8,ESPECIALIZAÇÃO,Saúde e Medicina Integrativa — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRSF69DC6,Lei de Propriedade Intelectual,University of Pennsylvania,Intermediate,,4.8,ESPECIALIZAÇÃO,"Direito de Propriedade Intelectual — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 8,7k"
+CRS630472,Design de interação,University of California San Diego,Intermediate,,4.5,ESPECIALIZAÇÃO,Design de Interação — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 150k
+CRS4EC931,Gestão Intercultural,ESCP Business School,Beginner,,4.6,CURSO,"Gestão Intercultural — Iniciante — CURSO. Alunos matriculados: 6,5k"
+CRSF13757,Fundamentos de negócios internacionais,University of London,Intermediate,,4.5,ESPECIALIZAÇÃO,Fundamentos de Negócios Internacionais - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 22k
+CRSE5FDEF,Conflitos cibernéticos internacionais,The State University of New York,Mixed,,4.4,CURSO,Conflitos Cibernéticos Internacionais — Misto — CURSO. Alunos matriculados: 25k
+CRSD78FB4,Direito Internacional Humanitário na Teoria e na Prática,Kalshoven-Gieskes Forum,Beginner,,4.8,CURSO,Direito Internacional Humanitário na Teoria e Prática — Iniciante — CURSO. Alunos matriculados: 22k
+CRS2399CD,Direito Internacional em Ação: Um Guia para os Tribunais Internacionais e Tribunais em Haia,Universiteit Leiden,Mixed,,4.8,CURSO,Direito Internacional em Ação: Um Guia para os Tribunais e Tribunais Internacionais em Haia — Misto — CURSO. Alunos matriculados: 36k
+CRS01626C,Direito Internacional em Ação: a Arbitragem de Disputas Internacionais,Universiteit Leiden,Mixed,,4.8,CURSO,Direito Internacional em Ação: a Arbitragem de Disputas Internacionais — Mista — CURSO. Alunos matriculados: 19k
+CRSEEB432,Liderança Internacional e Comportamento Organizacional,Università Bocconi,Mixed,,4.8,CURSO,Liderança Internacional e Comportamento Organizacional — Misto — CURSO. Alunos matriculados: 41k
+CRSC3E54C,Marketing Internacional e Crescimento Intersetorial,Yonsei University,Beginner,,4.6,ESPECIALIZAÇÃO,Marketing Internacional e Crescimento Interindustrial - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 26k
+CRSB8AF85,Gestão de Organizações Internacionais,University of Geneva,Beginner,,4.8,CURSO,Gestão de Organizações Internacionais — Iniciante — CURSO. Alunos matriculados: 20k
+CRSA5C173,Gestão de Segurança Internacional,Erasmus University Rotterdam,Beginner,,4.5,CURSO,"Gestão de Segurança Internacional — Iniciante — CURSO. Alunos matriculados: 2,2k"
+CRS5B1B40,Saúde Internacional da Mulher e Direitos Humanos,Stanford University,Beginner,,4.9,CURSO,Saúde Internacional da Mulher e Direitos Humanos — Iniciante — CURSO. Alunos matriculados: 35k
+CRS8A3678,Migrações internacionais: uma questão global,Sciences Po,Beginner,,4.6,CURSO,Migrações internacionais: uma questão global — Iniciante — CURSO. Alunos matriculados: 11k
+CRS2EEFA8,Conexão com a Internet: como ficar on-line?,Cisco,Beginner,,4.7,CURSO,Conexão com a Internet: como ficar on-line? — Iniciante — CURSO. Alunos matriculados: 36k
+CRS57613B,Gigantes da Internet: a lei e a economia das plataformas de mídia,The University of Chicago,Mixed,,4.8,CURSO,Gigantes da Internet: A Lei e a Economia das Plataformas de Mídia - Mistas - CURSO. Alunos matriculados: 38k
+CRSDACDC6,Entrevistando e retomando a redação em inglês,"University of Maryland, College Park",Intermediate,,4.6,ESPECIALIZAÇÃO,Entrevistas e Redação de Currículos em Inglês — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 66k
+CRS8AEBA9,Introdução à Ciência de Dados: Programação Estatística com R,Universidad Nacional Autónoma de México,Beginner,,4.7,CURSO,Introdução à Ciência de Dados: Programação Estatística com R — Iniciante — CURSO. Alunos matriculados: 140k
+CRS0D6304,Introdução à programação em Python I: Aprendendo a programar com Python,Pontificia Universidad Católica de Chile,Beginner,,4.4,CURSO,Introdução à programação em Python I: Aprendendo a programar com Python — Iniciante — CURSO. Alunos matriculados: 100k
+CRS18849B,Introdução aos Direitos Humanos,University of Geneva,Mixed,,4.8,CURSO,Introdução aos Direitos Humanos — Misto — CURSO. Alunos matriculados: 46k
+CRS7017F8,Introdução ao Ableton Live,Berklee College of Music,Mixed,,4.8,CURSO,Introdução ao Ableton Live — Misto — CURSO. Alunos matriculados: 60k
+CRSBBBDE5,Introdução à Inteligência Artificial (IA),IBM,Beginner,,4.7,CURSO,Introdução à Inteligência Artificial (IA) — Iniciante — CURSO. Alunos matriculados: 44k
+CRS5FC6ED,Introdução ao Big Data,University of California San Diego,Mixed,,4.6,CURSO,Introdução ao Big Data — Misto — CURSO. Alunos matriculados: 160k
+CRS30614E,Introdução às tecnologias Blockchain,INSEAD,Beginner,,4.7,CURSO,Introdução às Tecnologias Blockchain — Iniciante — CURSO. Alunos matriculados: 16k
+CRS8BB9A5,Introdução ao câncer de mama,Yale University,Mixed,,4.9,CURSO,Introdução ao Câncer de Mama — Misto — CURSO. Alunos matriculados: 27k
+CRS407781,Introdução à análise de negócios: comunicação com dados,University of Illinois at Urbana-Champaign,Intermediate,,4.7,CURSO,Introdução ao Business Analytics: Comunicação com Dados — Intermediário — CURSO. Alunos matriculados: 14k
+CRS5DDEA4,Introdução ao CSS3,University of Michigan,Mixed,,4.8,CURSO,Introdução ao CSS3 — Misto — CURSO. Alunos matriculados: 84k
+CRSC04531,Introdução ao Cálculo,The University of Sydney,Intermediate,,4.8,CURSO,Introdução ao Cálculo — Intermediário — CURSO. Alunos matriculados: 53k
+CRSDF8600,Introdução à Química: Reações e Razões,Duke University,Beginner,,4.8,CURSO,Introdução à Química: Reações e Razões — Iniciante — CURSO. Alunos matriculados: 46k
+CRS5F850B,Introdução à Música Clássica,Yale University,Mixed,,4.9,CURSO,Introdução à Música Clássica — Mista — CURSO. Alunos matriculados: 150k
+CRS8CBDF4,Introdução à computação em nuvem,IBM,Beginner,,4.6,CURSO,"Introdução à Computação em Nuvem — Iniciante — CURSO. Alunos matriculados: 2,6k"
+CRS7CA307,Introdução à programação de computadores,"Goldsmiths, University of London",Beginner,,4.3,CURSO,Introdução à Programação de Computadores — Iniciante — CURSO. Alunos matriculados: 20k
+CRSD2A044,Introdução à Ciência da Computação e Programação,"Goldsmiths, University of London",Beginner,,4.3,ESPECIALIZAÇÃO,Introdução à Ciência da Computação e Programação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 32k
+CRSAE3B94,Introdução às finanças corporativas,University of Pennsylvania,Mixed,,4.6,CURSO,Introdução a Finanças Corporativas — Misto — CURSO. Alunos matriculados: 130k
+CRSC1C140,Introdução aos ataques cibernéticos,New York University,Beginner,,4.7,CURSO,Introdução aos Ataques Cibernéticos — Iniciante — CURSO. Alunos matriculados: 27k
+CRS2707A7,Introdução à segurança cibernética,New York University,Beginner,,4.7,ESPECIALIZAÇÃO,Introdução à Segurança Cibernética — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 32k
+CRS836EFE,Introdução às ferramentas de segurança cibernética e ataques cibernéticos,IBM,Beginner,,4.5,CURSO,Introdução às ferramentas de segurança cibernética e ataques cibernéticos — Iniciante — CURSO. Alunos matriculados: 30k
+CRSB05DD7,Introdução à análise de dados usando Excel,Rice University,Mixed,,4.7,CURSO,Introdução à Análise de Dados Utilizando Excel — Misto — CURSO. Alunos matriculados: 99k
+CRSD55A3C,Introdução à Ciência de Dados,IBM,Beginner,,4.6,ESPECIALIZAÇÃO,Introdução à Ciência de Dados — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 310k
+CRS4FC34E,Introdução à ciência de dados em Python,University of Michigan,Intermediate,,4.5,CURSO,Introdução à Ciência de Dados em Python — Intermediário — CURSO. Alunos matriculados: 390k
+CRS1D9D4E,Introdução à Medicina Dentária,University of Pennsylvania,Beginner,,4.8,CURSO,Introdução à Medicina Dentária — Iniciante — CURSO. Alunos matriculados: 25k
+CRS2EDACE,Introdução à Matemática Discreta para Ciência da Computação,National Research University Higher School of Economics,Beginner,,4.4,ESPECIALIZAÇÃO,Introdução à Matemática Discreta para Ciência da Computação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 75k
+CRS453725,Introdução à Eletrônica,Georgia Institute of Technology,Mixed,,4.7,CURSO,Introdução à Eletrônica — Mista — CURSO. Alunos matriculados: 110k
+CRS007896,Introdução ao software de sistemas embarcados e ambientes de desenvolvimento,University of Colorado Boulder,Intermediate,,4.5,CURSO,Introdução a Software de Sistemas Embarcados e Ambientes de Desenvolvimento — Intermediário — CURSO. Alunos matriculados: 41k
+CRS7C7809,Introdução à Mecânica de Engenharia,Georgia Institute of Technology,Mixed,,4.7,CURSO,Introdução à Engenharia Mecânica — Mista — CURSO. Alunos matriculados: 150k
+CRSB1B0EC,Introdução à legislação e política ambiental,The University of North Carolina at Chapel Hill,Mixed,,4.8,CURSO,Introdução ao Direito e Política Ambiental - Misto - CURSO. Alunos matriculados: 34k
+CRSF7FDF2,Introdução à Contabilidade Financeira,University of Pennsylvania,Mixed,,4.7,CURSO,Introdução à Contabilidade Financeira — Mista — CURSO. Alunos matriculados: 200 mil
+CRS1D4171,Introdução à Ciência Forense,"Nanyang Technological University, Singapore",Mixed,,4.9,CURSO,Introdução à Ciência Forense — Mista — CURSO. Alunos matriculados: 47k
+CRSCA9924,Introdução ao desenvolvimento de jogos,Michigan State University,Mixed,,4.8,CURSO,Introdução ao Desenvolvimento de Jogos — Misto — CURSO. Alunos matriculados: 79k
+CRSB7E7A1,Introdução à Genética e Evolução,Duke University,Mixed,,4.8,CURSO,Introdução à Genética e Evolução — Mista — CURSO. Alunos matriculados: 74k
+CRS07222B,Introdução às tecnologias genômicas,Johns Hopkins University,Mixed,,4.6,CURSO,Introdução às Tecnologias Genômicas — Misto — CURSO. Alunos matriculados: 42k
+CRSDF76B7,Introdução ao HTML5,University of Michigan,Mixed,,4.7,CURSO,Introdução ao HTML5 — Misto — CURSO. Alunos matriculados: 220k
+CRSEC0FE7,Introdução à criação de imagens,California Institute of the Arts,Beginner,,4.5,CURSO,Introdução à Criação de Imagens - Iniciante - CURSO. Alunos matriculados: 54k
+CRS296EE5,Introdução à Propriedade Intelectual,University of Pennsylvania,Beginner,,4.8,CURSO,Introdução à Propriedade Intelectual — Iniciante — CURSO. Alunos matriculados: 6k
+CRS54BC9D,Introdução ao Direito Penal Internacional,Case Western Reserve University,Mixed,,4.8,CURSO,Introdução ao Direito Penal Internacional — Misto — CURSO. Alunos matriculados: 82k
+CRS6D92FC,Introdução ao Marketing,University of Pennsylvania,Mixed,,4.8,CURSO,Introdução ao Marketing — Misto — CURSO. Alunos matriculados: 220k
+CRS30B4DF,Introdução ao pensamento matemático,Stanford University,Intermediate,,4.8,CURSO,Introdução ao Pensamento Matemático - Intermediário - CURSO. Alunos matriculados: 270k
+CRS6652D6,Introdução ao gerenciamento de operações,University of Pennsylvania,Mixed,,4.5,CURSO,Introdução à Gestão de Operações — Mista — CURSO. Alunos matriculados: 87k
+CRSFE4AE4,Introdução à marca pessoal,University of Virginia,Beginner,,4.4,CURSO,Introdução à Marca Pessoal — Iniciante — CURSO. Alunos matriculados: 140k
+CRS00CAC2,Introdução à Filosofia,The University of Edinburgh,Mixed,,4.6,CURSO,Introdução à Filosofia — Mista — CURSO. Alunos matriculados: 370k
+CRSA3B58F,Introdução à construção e análise de portfólio com Python,EDHEC Business School,Mixed,,4.8,CURSO,Introdução à construção e análise de portfólio com Python — Misto — CURSO. Alunos matriculados: 11k
+CRS02A714,Introdução à Probabilidade e Dados,Duke University,Beginner,,4.7,CURSO,Introdução à Probabilidade e Dados - Iniciante - CURSO. Alunos matriculados: 160k
+CRS83DC82,Introdução à programação em C,Duke University,Beginner,,4.7,ESPECIALIZAÇÃO,Introdução à Programação em C — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 82k
+CRS7AC6BC,Introdução à programação com MATLAB,Vanderbilt University,Beginner,,4.8,CURSO,Introdução à Programação com MATLAB — Iniciante — CURSO. Alunos matriculados: 270k
+CRS4EEB2F,Introdução à Psicologia,Yale University,Beginner,,4.9,CURSO,Introdução à Psicologia — Iniciante — CURSO. Alunos matriculados: 270k
+CRSE317AB,Introdução aos scripts em Python,Rice University,Beginner,,4.7,ESPECIALIZAÇÃO,Introdução a Scripts em Python — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 49k
+CRS890584,Introdução aos carros autônomos,University of Toronto,Advanced,,4.8,CURSO,Introdução aos Carros Autônomos — Avançado — CURSO. Alunos matriculados: 39k
+CRSB45E08,Introdução a planilhas e modelos,University of Pennsylvania,Mixed,,4.2,CURSO,Introdução a Planilhas e Modelos — Misto — CURSO. Alunos matriculados: 76k
+CRSC27AF0,Introdução à Estatística e Análise de Dados em Saúde Pública,Imperial College London,Beginner,,4.7,CURSO,Introdução à Estatística e Análise de Dados em Saúde Pública — Iniciante — CURSO. Alunos matriculados: 12k
+CRSDC83E6,Introdução à Sustentabilidade,University of Illinois at Urbana-Champaign,Mixed,,4.8,CURSO,Introdução à Sustentabilidade — Misto — CURSO. Alunos matriculados: 69k
+CRSA9CF37,Introdução à Revisão Sistemática e Metanálise,Johns Hopkins University,Mixed,,4.8,CURSO,Introdução à Revisão Sistemática e Metanálise — Mista — CURSO. Alunos matriculados: 67k
+CRS9E43F6,Introdução à Engenharia de Sistemas,UNSW Sydney (The University of New South Wales),Mixed,,4.7,CURSO,Introdução à Engenharia de Sistemas — Mista — CURSO. Alunos matriculados: 33k
+CRSF5D7EE,"Introdução ao TensorFlow para inteligência artificial, aprendizado de máquina e aprendizado profundo",deeplearning.ai,Intermediate,,4.7,CURSO,"Introdução ao TensorFlow para Inteligência Artificial, Aprendizado de Máquina e Aprendizado Profundo — Intermediário — CURSO. Alunos matriculados: 150k"
+CRS448A5F,Introdução à Termodinâmica: Transferindo Energia daqui para lá,University of Michigan,Beginner,,4.8,CURSO,"Introdução à Termodinâmica: Transferindo Energia daqui para lá — Iniciante — CURSO. Alunos matriculados: 4,1k"
+CRSD32D15,"Introdução à negociação, aprendizado de máquina e GCP",New York Institute of Finance,Intermediate,,4.0,CURSO,"Introdução ao Trading, Machine Learning e GCP — Intermediário — CURSO. Alunos matriculados: 13k"
+CRS489372,Introdução à Tipografia,California Institute of the Arts,Beginner,,4.8,CURSO,Introdução à Tipografia — Iniciante — CURSO. Alunos matriculados: 72k
+CRS10047C,Introdução ao design de experiência do usuário,Georgia Institute of Technology,Beginner,,4.5,CURSO,Introdução ao Design de Experiência do Usuário — Iniciante — CURSO. Alunos matriculados: 87k
+CRSC7DD26,Introdução aos princípios e processos de experiência do usuário,University of Michigan,Beginner,,4.8,CURSO,Introdução aos Princípios e Processos de Experiência do Usuário — Iniciante — CURSO. Alunos matriculados: 16k
+CRSFED3BD,Introdução ao Desenvolvimento Web,"University of California, Davis",Beginner,,4.7,CURSO,Introdução ao Desenvolvimento Web - Iniciante - CURSO. Alunos matriculados: 76k
+CRSF8AA13,Introdução à Biologia do Câncer,Johns Hopkins University,Beginner,,4.8,CURSO,Introdução à Biologia do Câncer — Iniciante — CURSO. Alunos matriculados: 110k
+CRS6F9906,Fisiologia Humana Introdutória,Duke University,Mixed,,4.7,CURSO,Fisiologia Humana Introdutória - Mista - CURSO. Alunos matriculados: 270k
+CRSC52B9F,Introdução aos Princípios e Práticas da Gestão De Projetos,Universidade de São Paulo,Beginner,,4.9,ESPECIALIZAÇÃO,Introdução aos Princípios e Práticas da Gestão De Projetos — Beginner — SPECIALIZATION. Students enrolled: 4.5k
+CRS6439EA,Introdução à Ciência da Computação com Python Parte 1,Universidade de São Paulo,Beginner,,4.9,CURSO,Introdução à Ciência da Computação com Python Parte 1 — Beginner — COURSE. Students enrolled: 120k
+CRS897C91,Gestão de Investimentos,University of Geneva,Beginner,,4.7,ESPECIALIZAÇÃO,Gestão de Investimentos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 99k
+CRSAECD42,Gestão de investimentos com Python e aprendizado de máquina,EDHEC Business School,Beginner,,4.6,ESPECIALIZAÇÃO,Gestão de Investimentos com Python e Machine Learning — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRS630C93,Gestão de investimentos e portfólio,Rice University,Beginner,,4.5,ESPECIALIZAÇÃO,Gestão de Investimentos e Portfólios — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 49k
+CRS16F430,Japonês para iniciantes 1,Saint Petersburg State University,Beginner,,4.6,CURSO,"Japonês para iniciantes 1 — Iniciante — CURSO. Alunos matriculados: 4,4k"
+CRS100A66,Fundamentos de programação Java e engenharia de software,Duke University,Beginner,,4.6,ESPECIALIZAÇÃO,Fundamentos de Programação Java e Engenharia de Software - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 380k
+CRS50BF7B,Programação Java: Resolvendo Problemas com Software,Duke University,Beginner,,4.6,CURSO,Programação Java: Resolvendo Problemas com Software — Iniciante — CURSO. Alunos matriculados: 160k
+CRS937BAA,Julia Programação Científica,University of Cape Town,Beginner,,4.5,CURSO,Julia Programação Científica — Iniciante — CURSO. Alunos matriculados: 22k
+CRS573CB6,Kotlin para desenvolvedores Java,JetBrains,Intermediate,,4.7,CURSO,Kotlin para desenvolvedores Java - Intermediário - CURSO. Alunos matriculados: 37k
+CRSC36EDE,Excelência operacional na prática,ESSEC Business School,Beginner,,4.7,CURSO,Excelência operacional na prática — Iniciante — CURSO. Alunos matriculados: 8k
+CRSABE45E,"Investimento de impacto, finanças que mudam o mundo",ESSEC Business School,Beginner,,4.6,ESPECIALIZAÇÃO,"Investimento de impacto, finanças que mudam o mundo — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 6,3k"
+CRS7E9CCF,Desenvolvimento de Liderança para Engenheiros,Rice University,Beginner,,4.7,ESPECIALIZAÇÃO,Desenvolvimento de Liderança para Engenheiros — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 17k
+CRS065FD6,Liderança nas Organizações do Século 21,Copenhagen Business School,Mixed,,4.7,CURSO,Liderança nas Organizações do Século 21 — Mista — CURSO. Alunos matriculados: 34k
+CRS6BD59D,Líder em Qualidade e Segurança em Saúde,The George Washington University,Beginner,,4.8,CURSO,Liderando Qualidade e Segurança em Saúde - Iniciante - CURSO. Alunos matriculados: 16k
+CRS032045,Liderando Pessoas e Equipes,University of Michigan,Beginner,,4.7,ESPECIALIZAÇÃO,Liderança de Pessoas e Equipes — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 220k
+CRS8B7F75,"Liderando pela Equidade, Diversidade e Inclusão no Ensino Superior",University of Michigan,Intermediate,,4.7,CURSO,"Liderando pela Equidade, Diversidade e Inclusão no Ensino Superior - Intermediário - CURSO. Alunos matriculados: 5,9k"
+CRS927E96,Liderança: Gestão e Liderança de Recursos Humanos,Macquarie University,Intermediate,,4.8,ESPECIALIZAÇÃO,Liderança: Gestão e Liderança de Recursos Humanos — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 16k
+CRS451AB1,Aprenda chinês: preparação para o teste HSK,Peking University,Beginner,,4.8,ESPECIALIZAÇÃO,Aprenda Chinês: Preparação para Teste HSK — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 43k
+CRSDB7CC5,Aprenda inglês,Tsinghua University,Beginner,,4.3,ESPECIALIZAÇÃO,Aprenda Inglês — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 22k
+CRS713165,Aprenda inglês: conversação e audição acadêmica avançada,"University of California, Irvine",Intermediate,,4.5,ESPECIALIZAÇÃO,Aprenda Inglês: Conversação e Compreensão Acadêmica Avançada - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 78k
+CRSC404F7,Aprenda inglês: gramática e pontuação avançadas,"University of California, Irvine",Advanced,,4.8,ESPECIALIZAÇÃO,Aprenda Inglês: Gramática e Pontuação Avançada — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 52k
+CRS625039,Aprenda Inglês: Gramática Intermediária,"University of California, Irvine",Intermediate,,4.7,ESPECIALIZAÇÃO,Aprenda Inglês: Gramática Intermediária — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 120k
+CRS9C3E5F,Aprenda chinês mandarim,Shanghai Jiao Tong University,Beginner,,4.8,ESPECIALIZAÇÃO,Aprenda mandarim — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 39k
+CRS9C21C1,Aprenda noções básicas de SQL para ciência de dados,"University of California, Davis",Beginner,,4.6,ESPECIALIZAÇÃO,Aprenda SQL Básico para Ciência de Dados - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 160k
+CRS73AA99,Aprenda espanhol: vocabulário básico de espanhol,"University of California, Davis",Beginner,,4.6,ESPECIALIZAÇÃO,Aprenda espanhol: Vocabulário básico de espanhol — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 80k
+CRS0A09FD,Aprenda a programar: os fundamentos,University of Toronto,Beginner,,4.8,CURSO,Aprenda a Programar: Os Fundamentos — Iniciante — CURSO. Alunos matriculados: 180k
+CRS9EABE0,Aprenda a falar coreano 1,Yonsei University,Beginner,,4.9,CURSO,Aprenda a Falar Coreano 1 — Iniciante — CURSO. Alunos matriculados: 120k
+CRS9BD8EF,Aprendendo a ensinar online,UNSW Sydney (The University of New South Wales),Beginner,,4.7,CURSO,Aprendendo a Ensinar Online — Iniciante — CURSO. Alunos matriculados: 68k
+CRSEFD1D9,Tecnologia jurídica e startups,IE Business School,Intermediate,,4.5,CURSO,"Legal Tech & Startups — Intermediário — CURSO. Alunos matriculados: 7,2k"
+CRS88D83C,Os Fundamentos da Negociação,ESSEC Business School,Beginner,,4.7,CURSO,Os Fundamentos da Negociação - Iniciante - CURSO. Alunos matriculados: 10k
+CRS968128,Liderança eficaz para o século 21,Universidad de los Andes,Intermediate,,4.8,ESPECIALIZAÇÃO,Liderança eficaz para o século 21 — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRS1028E7,Circuitos Lineares 1: Análise DC,Georgia Institute of Technology,Mixed,,4.6,CURSO,Circuitos Lineares 1: Análise DC — Misto — CURSO. Alunos matriculados: 29k
+CRS3C2CB6,O amor como força para a justiça social,Stanford University,Beginner,,4.7,CURSO,O Amor como Força de Justiça Social — Iniciante — CURSO. Alunos matriculados: 14k
+CRS091FA9,Aprendizado de máquina,University of Washington,Intermediate,,4.6,ESPECIALIZAÇÃO,Aprendizado de Máquina — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 290k
+CRS480D42,Fundamentos do aprendizado de máquina: uma abordagem de estudo de caso,University of Washington,Mixed,,4.6,CURSO,Fundamentos do aprendizado de máquina: uma abordagem de estudo de caso - mista - CURSO. Alunos matriculados: 240k
+CRSC42909,Aprendizado de máquina e aprendizado por reforço em finanças,New York University,Intermediate,,3.7,ESPECIALIZAÇÃO,Aprendizado de Máquina e Aprendizado por Reforço em Finanças - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 29k
+CRSDF9340,Aprendizado de máquina para todos,University of London,Beginner,,4.6,CURSO,Aprendizado de Máquina para Todos — Iniciante — CURSO. Alunos matriculados: 19k
+CRS0DA64A,Aprendizado de máquina para profissionais de negócios,Google Cloud,Intermediate,,4.6,CURSO,Aprendizado de Máquina para Profissionais de Negócios — Intermediário — CURSO. Alunos matriculados: 58k
+CRSA625CF,Aprendizado de máquina para negociação,Google Cloud,Intermediate,,3.9,ESPECIALIZAÇÃO,Aprendizado de Máquina para Negociação — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 15k
+CRS5AD799,Aprendizado de máquina com Python,IBM,Intermediate,,4.7,CURSO,Aprendizado de Máquina com Python — Intermediário — CURSO. Alunos matriculados: 120k
+CRS814AF4,Aprendizado de máquina com TensorFlow no Google Cloud Platform,Google Cloud,Intermediate,,4.5,ESPECIALIZAÇÃO,Machine Learning com TensorFlow no Google Cloud Platform — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 72k
+CRSEE7F46,Magia na Idade Média,Universitat de Barcelona,Beginner,,4.6,CURSO,Magia na Idade Média — Iniciante — CURSO. Alunos matriculados: 78k
+CRS0E5056,Fazendo Arquitetura,IE School of Architecture & Design,Beginner,,4.7,CURSO,Fazendo Arquitetura — Iniciante — CURSO. Alunos matriculados: 43k
+CRSDADA11,Gestão de Empresas de Moda e Luxo,Università Bocconi,Mixed,,4.7,CURSO,Gestão de Empresas de Moda e Luxo — Mista — CURSO. Alunos matriculados: 120k
+CRSA08173,Fundamentos de Contabilidade Gerencial,University of Virginia,Beginner,,4.9,CURSO,Fundamentos de Contabilidade Gerencial — Iniciante — CURSO. Alunos matriculados: 11k
+CRS8755CD,Economia Gerencial e Análise de Negócios,University of Illinois at Urbana-Champaign,Beginner,,4.7,ESPECIALIZAÇÃO,Economia Gerencial e Análise de Negócios — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 55k
+CRSF34E4D,Gerenciando Inovação e Design Thinking,HEC Paris,Beginner,,4.7,ESPECIALIZAÇÃO,Gerenciando Inovação e Design Thinking — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRSFB76D7,Gerenciando riscos e mudanças do projeto,"University of California, Irvine",Mixed,,4.7,CURSO,Gerenciando Riscos e Mudanças do Projeto - Misto - CURSO. Alunos matriculados: 71k
+CRSD45DB9,Gestão do capital social e humano,University of Pennsylvania,Beginner,,4.5,CURSO,Gestão do Capital Social e Humano — Iniciante — CURSO. Alunos matriculados: 27k
+CRSB86122,Gerenciando sua saúde: o papel da fisioterapia e dos exercícios,University of Toronto,Beginner,,4.6,CURSO,Gerenciando sua saúde: o papel da fisioterapia e dos exercícios - iniciante - CURSO. Alunos matriculados: 47k
+CRS023157,Pesquisa de mercado,"University of California, Davis",Beginner,,4.5,ESPECIALIZAÇÃO,Pesquisa de Mercado — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 22k
+CRS11605F,Marketing Digital,Universidade de São Paulo,Beginner,,4.8,CURSO,Marketing Digital — Iniciante — CURSO. Alunos matriculados: 81k
+CRS4C52F7,Gerencial de Marketing,Universidad de Chile,Intermediate,,4.7,CURSO,Marketing Gerencial — Intermediário — CURSO. Alunos matriculados: 49k
+CRS165F8E,Implementação do mix de marketing,IE Business School,Beginner,,4.6,ESPECIALIZAÇÃO,Implementação do Marketing Mix — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 93k
+CRS51AC36,Estratégia de Marketing,IE Business School,Beginner,,4.4,ESPECIALIZAÇÃO,Estratégia de Marketing — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 57k
+CRSAB6CDB,Marketing Verde,Universidad de los Andes,Mixed,,4.8,CURSO,Marketing Verde — Misto — CURSO. Alunos matriculados: 58k
+CRS595DF5,Marketing com Redes Sociais,Tecnológico de Monterrey,Intermediate,,4.4,ESPECIALIZAÇÃO,Marketing con Redes Sociales — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 60k
+CRS4FF9FC,Marketing em um mundo digital,University of Illinois at Urbana-Champaign,Beginner,,4.7,CURSO,Marketing no Mundo Digital - Iniciante - CURSO. Alunos matriculados: 310k
+CRS715342,Dominando a análise de dados no Excel,Duke University,Mixed,,4.2,CURSO,Domínio da Análise de Dados em Excel — Misto — CURSO. Alunos matriculados: 280k
+CRSEC9E94,Dominando o Final Cut Pro,LearnQuest,Beginner,,4.6,CURSO,"Dominando o Final Cut Pro - Iniciante - CURSO. Alunos matriculados: 8,4k"
+CRS78CF02,Dominando o desenvolvimento de software em R,Johns Hopkins University,Beginner,,4.3,ESPECIALIZAÇÃO,Dominando Desenvolvimento de Software em R — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 52k
+CRS78B356,Ciência dos materiais: 10 coisas que todo engenheiro deve saber,"University of California, Davis",Mixed,,4.7,CURSO,Ciência dos Materiais: 10 coisas que todo engenheiro deve saber - Misto - CURSO. Alunos matriculados: 48k
+CRSC01A32,Matemática para Ciência de Dados,National Research University Higher School of Economics,Beginner,,4.5,ESPECIALIZAÇÃO,Matemática para Ciência de Dados — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 12k
+CRS2BC13E,Matemática para aprendizado de máquina,Imperial College London,Beginner,,4.6,ESPECIALIZAÇÃO,Matemática para Aprendizado de Máquina — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 150k
+CRSD99B3C,Matemática para Aprendizado de Máquina: Álgebra Linear,Imperial College London,Beginner,,4.7,CURSO,Matemática para Aprendizado de Máquina: Álgebra Linear — Iniciante — CURSO. Alunos matriculados: 140k
+CRS62F9AE,Matemática para Aprendizado de Máquina: Cálculo Multivariado,Imperial College London,Beginner,,4.7,CURSO,Matemática para Aprendizado de Máquina: Cálculo Multivariado — Iniciante — CURSO. Alunos matriculados: 51k
+CRSFBECDE,Matemática para Aprendizado de Máquina: PCA,Imperial College London,Intermediate,,4.0,CURSO,Matemática para Aprendizado de Máquina: PCA — Intermediário — CURSO. Alunos matriculados: 33k
+CRSAAC915,Cannabis medicinal: os efeitos do THC e do CBD na saúde,University of Colorado Boulder,Beginner,,4.8,ESPECIALIZAÇÃO,"Cannabis Medicinal: Os Efeitos do THC e do CBD na Saúde — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 4,8k"
+CRS8CF973,Neurociência Médica,Duke University,Advanced,,4.9,CURSO,Neurociência Médica - Avançado - CURSO. Alunos matriculados: 170k
+CRS6BB86D,Memórias e ensaio pessoal: escreva sobre você,Wesleyan University,Beginner,,4.3,ESPECIALIZAÇÃO,Memórias e ensaio pessoal: Escreva sobre você - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 13k
+CRS404E3F,Métodos e Estatística em Ciências Sociais,University of Amsterdam,Beginner,,4.6,ESPECIALIZAÇÃO,Métodos e Estatística em Ciências Sociais — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 260k
+CRSE74857,Princípios de Microeconomia,University of Illinois at Urbana-Champaign,Beginner,,4.9,CURSO,Princípios de Microeconomia - Iniciante - CURSO. Alunos matriculados: 73k
+CRSC19BF4,Microeconomia: o poder dos mercados,University of Pennsylvania,Mixed,,4.7,CURSO,Microeconomia: O Poder dos Mercados — Misto — CURSO. Alunos matriculados: 34k
+CRS8E8A4D,Mindshift: supere obstáculos ao aprendizado e descubra seu potencial oculto,McMaster University,Beginner,,4.8,CURSO,Mindshift: Supere obstáculos ao aprendizado e descubra seu potencial oculto - Iniciante - CURSO. Alunos matriculados: 230k
+CRS0A9C38,Milagres da linguagem humana: uma introdução à linguística,Universiteit Leiden,Beginner,,4.7,CURSO,Milagres da Linguagem Humana: Uma Introdução à Lingüística — Iniciante — CURSO. Alunos matriculados: 120k
+CRSACF35E,Pensamento Modelo,University of Michigan,Mixed,,4.8,CURSO,Pensamento de Modelo - Misto - CURSO. Alunos matriculados: 130k
+CRS16A594,Modelando Riscos e Realidades,University of Pennsylvania,Mixed,,4.6,CURSO,Modelagem de Riscos e Realidades — Mista — CURSO. Alunos matriculados: 36k
+CRSFEF311,Arte Moderna e Ideias,The Museum of Modern Art,Beginner,,4.7,CURSO,Arte Moderna e Ideias — Iniciante — CURSO. Alunos matriculados: 310k
+CRS2B7780,Análise moderna de Big Data com SQL,Cloudera,Beginner,,4.8,ESPECIALIZAÇÃO,Análise Moderna de Big Data com SQL — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRSB073E9,"Robótica Moderna: Mecânica, Planejamento e Controle",Northwestern University,Intermediate,,4.7,ESPECIALIZAÇÃO,"Robótica Moderna: Mecânica, Planejamento e Controle - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 21k"
+CRS16A6EB,Modernizando data lakes e data warehouses com o GCP,Google Cloud,Intermediate,,4.7,CURSO,"Modernizando Data Lakes e Data Warehouses com GCP — Intermediário — CURSO. Alunos matriculados: 9,1k"
+CRS85DCB4,Fundamentos Morais da Política,Yale University,Mixed,,4.8,CURSO,Fundamentos Morais da Política - Misto - CURSO. Alunos matriculados: 100k
+CRS4DAA5F,Mais introdução à contabilidade financeira,University of Pennsylvania,Mixed,,4.9,CURSO,Mais Introdução à Contabilidade Financeira - Mista - CURSO. Alunos matriculados: 40k
+CRS629316,Montanhas 101,University of Alberta,Mixed,,4.9,CURSO,Montanhas 101 — Misto — CURSO. Alunos matriculados: 44k
+CRS73FD7B,Gestão de Resíduos Sólidos Municipais em Países em Desenvolvimento,École Polytechnique Fédérale de Lausanne,Intermediate,,4.8,CURSO,Gestão de Resíduos Sólidos Municipais em Países em Desenvolvimento — Intermediário — CURSO. Alunos matriculados: 59k
+CRSDE7E39,Negócios musicais,Berklee College of Music,Beginner,,4.8,ESPECIALIZAÇÃO,Music Business — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 42k
+CRS093476,Fundações de negócios musicais,Berklee College of Music,Mixed,,4.9,CURSO,Fundações do negócio musical - Misto - CURSO. Alunos matriculados: 34k
+CRS4E8AF1,Produção Musical,Berklee College of Music,Beginner,,4.8,ESPECIALIZAÇÃO,Produção Musical — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 70k
+CRSA406D2,Nanotecnologia: um curso para criadores,Duke University,Mixed,,4.8,CURSO,Nanotecnologia: Um Curso Maker - Misto - CURSO. Alunos matriculados: 21k
+CRSE77489,Processamento de linguagem natural no TensorFlow,deeplearning.ai,Intermediate,,4.6,CURSO,Processamento de linguagem natural no TensorFlow — Intermediário — CURSO. Alunos matriculados: 40k
+CRS51DF7E,Negociação bem-sucedida: estratégias e habilidades essenciais (em espanhol),University of Michigan,Mixed,,4.8,CURSO,Negociação de sucesso: estratégias e habilidades essenciais (em espanhol) — Misto — CURSO. Alunos matriculados: 95k
+CRS4CC43C,"Negociação, Mediação e Resolução de Conflitos",ESSEC Business School,Beginner,,4.7,ESPECIALIZAÇÃO,"Negociação, Mediação e Resolução de Conflitos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 22k"
+CRS90B373,Arquitetura de rede e segurança com VMware NSX,VMware,Intermediate,,4.8,CURSO,Arquitetura de rede e segurança com VMware NSX — Intermediário — CURSO. Alunos matriculados: 17k
+CRS14EAA4,Rede no Google Cloud,Google Cloud,Intermediate,,4.7,ESPECIALIZAÇÃO,Networking em Google Cloud — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 290k
+CRS9A64C5,Redes Neurais e Aprendizado Profundo,deeplearning.ai,Intermediate,,4.9,CURSO,Redes Neurais e Aprendizado Profundo — Intermediário — CURSO. Alunos matriculados: 630k
+CRSBAD63F,Neurolinguística,Saint Petersburg State University,Mixed,,4.7,CURSO,Neurolinguística — Mista — CURSO. Alunos matriculados: 41k
+CRSE6A272,Novas abordagens para combater o terrorismo: combater o extremismo violento,"University of Maryland, College Park",Beginner,,4.7,CURSO,Novas abordagens para combater o terrorismo: Combater o extremismo violento — Iniciante — CURSO. Alunos matriculados: 12k
+CRSD95AF6,Cuidados com o bebê recém-nascido,University of Colorado System,Beginner,,4.8,ESPECIALIZAÇÃO,"Cuidados com o Bebê Recém-Nascido — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,3k"
+CRS8BE660,Nutrição e obesidade: controle do excesso de peso,Universidad Nacional Autónoma de México,Beginner,,4.8,CURSO,Nutrição e obesidade: controle do excesso de peso — Iniciante — CURSO. Alunos matriculados: 100k
+CRSABCC51,Nutrição e estilo de vida na gravidez,Ludwig-Maximilians-Universität München (LMU),Intermediate,,4.8,CURSO,Nutrição e Estilo de Vida na Gravidez — Intermediário — CURSO. Alunos matriculados: 35k
+CRS028FB1,Programação Java Orientada a Objetos: Estruturas de Dados e Além,University of California San Diego,Intermediate,,4.7,ESPECIALIZAÇÃO,Programação Java Orientada a Objetos: Estruturas de Dados e Além - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 250k
+CRSB85FAF,Programação Orientada a Objetos em Java,Duke University,Beginner,,4.6,ESPECIALIZAÇÃO,Programação Orientada a Objetos em Java — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 330k
+CRS5CB9D1,Estruturas de dados orientadas a objetos em C++,University of Illinois at Urbana-Champaign,Intermediate,,4.7,CURSO,Estruturas de Dados Orientadas a Objetos em C++ — Intermediário — CURSO. Alunos matriculados: 21k
+CRS9A870E,Design Orientado a Objetos,University of Alberta,Intermediate,,4.7,CURSO,Design Orientado a Objetos — Intermediário — CURSO. Alunos matriculados: 33k
+CRS50A8C5,Operações e mercados da indústria de petróleo e gás,Duke University,Mixed,,4.8,CURSO,Operações e Mercados da Indústria de Petróleo e Gás - Misto - CURSO. Alunos matriculados: 57k
+CRS86227F,"Desenvolvimento de software de código aberto, Linux e Git",The Linux Foundation,Beginner,,4.4,ESPECIALIZAÇÃO,"Desenvolvimento de Software Open Source, Linux e Git — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 13k"
+CRSE34A5F,Sistemas operacionais e você: tornando-se um usuário avançado,Google,Beginner,,4.6,CURSO,Sistemas operacionais e você: Tornando-se um usuário avançado - Iniciante - CURSO. Alunos matriculados: 76k
+CRS4C3DF1,Análise de Operações,University of Pennsylvania,Mixed,,4.7,CURSO,Análise de Operações - Mista - CURSO. Alunos matriculados: 80k
+CRS393EE5,Engenharia Óptica,University of Colorado Boulder,Advanced,,4.2,ESPECIALIZAÇÃO,"Engenharia Óptica — Avançada — ESPECIALIZAÇÃO. Alunos matriculados: 6,2k"
+CRSF49D4D,Liderança Organizacional,Northwestern University,Intermediate,,4.7,ESPECIALIZAÇÃO,Liderança Organizacional — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 92k
+CRS6104E0,Osteoarqueologia: a verdade em nossos ossos,Universiteit Leiden,Beginner,,4.7,CURSO,Osteoarqueologia: A verdade em nossos ossos — Iniciante — CURSO. Alunos matriculados: 22k
+CRSDE797E,Cuidados paliativos: não é mais apenas um hospício,University of Colorado System,Beginner,,4.8,ESPECIALIZAÇÃO,"Cuidados Paliativos: Não é mais apenas Hospice — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 3,2k"
+CRSDDCED2,Cibersegurança da Palo Alto Networks,Palo Alto Networks,Beginner,,4.6,ESPECIALIZAÇÃO,"Cibersegurança da Palo Alto Networks — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 9,1k"
+CRS103DBF,"Programação Paralela, Simultânea e Distribuída em Java",Rice University,Intermediate,,4.5,ESPECIALIZAÇÃO,"Programação Paralela, Simultânea e Distribuída em Java - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 30k"
+CRSE734B0,Física de Partículas: uma Introdução,University of Geneva,Mixed,,4.5,CURSO,Física de Partículas: uma Introdução — Mista — CURSO. Alunos matriculados: 42k
+CRS7FCA8F,Segurança do Paciente,Johns Hopkins University,Beginner,,4.8,ESPECIALIZAÇÃO,"Segurança do Paciente — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 8,8k"
+CRS72ABB6,Patrocínio Esportivo,Universitat Autònoma de Barcelona,Beginner,,4.6,CURSO,Patrocínio Deportivo — Iniciante — CURSO. Alunos matriculados: 12k
+CRS4D3B7F,Análise de Pessoas,University of Pennsylvania,Mixed,,4.5,CURSO,People Analytics — Misto — CURSO. Alunos matriculados: 84k
+CRSF049F5,Tempos e modais perfeitos,"University of California, Irvine",Intermediate,,4.7,CURSO,Tempos e modais perfeitos - Intermediário - CURSO. Alunos matriculados: 79k
+CRS324D54,Jornalismo digital e combate às notícias falsas,Universidad Nacional Autónoma de México,Beginner,,4.9,CURSO,"Periodismo digital e combate às notícias falsas — Iniciante — CURSO. Alunos matriculados: 8,9k"
+CRSED982E,Noções básicas de fotografia e muito mais: do smartphone à DSLR,Michigan State University,Beginner,,4.7,ESPECIALIZAÇÃO,Noções básicas de fotografia e muito mais: do smartphone à DSLR - iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 160k
+CRSB590CA,Métodos de Bioinformática Vegetal,University of Toronto,Beginner,,4.7,ESPECIALIZAÇÃO,Métodos de Bioinformática Vegetal — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 83k
+CRSCF567A,Política e Economia da Energia Internacional,Sciences Po,Beginner,,4.7,CURSO,Política e Economia da Energia Internacional — Iniciante — CURSO. Alunos matriculados: 34k
+CRS433A1E,Psiquiatria Positiva e Saúde Mental,The University of Sydney,Mixed,,4.8,CURSO,Psiquiatria Positiva e Saúde Mental — Mista — CURSO. Alunos matriculados: 72k
+CRS47BB55,Psicologia Positiva,The University of North Carolina at Chapel Hill,Mixed,,4.7,CURSO,Psicologia Positiva — Mista — CURSO. Alunos matriculados: 180k
+CRSFE8779,Psicologia Positiva: Aplicações e Intervenções,University of Pennsylvania,Beginner,,4.8,CURSO,Psicologia Positiva: Aplicações e Intervenções — Iniciante — CURSO. Alunos matriculados: 23k
+CRS8E7C8D,Psicologia Positiva: Ciência Visionária de Martin E. P. Seligman,University of Pennsylvania,Beginner,,4.8,CURSO,Psicologia Positiva: Ciência Visionária de Martin E. P. Seligman - Iniciante - CURSO. Alunos matriculados: 50k
+CRS71355B,Psicologia Positiva: Habilidades de Resiliência,University of Pennsylvania,Beginner,,4.6,CURSO,Psicologia Positiva: Habilidades de Resiliência — Iniciante — CURSO. Alunos matriculados: 40k
+CRS9E6766,Eletrônica de Potência,University of Colorado Boulder,Intermediate,,4.8,ESPECIALIZAÇÃO,Eletrônica de Potência — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 67k
+CRS8D969F,Ciência de dados prática com MATLAB,MathWorks,Beginner,,4.7,ESPECIALIZAÇÃO,Ciência de Dados Prática com MATLAB — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 10k
+CRS83F1DA,Análise prática de séries temporais,The State University of New York,Intermediate,,4.6,CURSO,Análise Prática de Séries Temporais — Intermediário — CURSO. Alunos matriculados: 39k
+CRS7157C5,Preparação para o exame Google Cloud Associate Cloud Engineer,Google Cloud,Beginner,,4.7,CURSO,Preparando-se para o exame Google Cloud Associate Cloud Engineer — Iniciante — CURSO. Alunos matriculados: 22k
+CRS93F485,Preparando-se para gerenciar recursos humanos,University of Minnesota,Mixed,,4.8,CURSO,Preparação para Gerenciar Recursos Humanos — Misto — CURSO. Alunos matriculados: 68k
+CRS5BC3BB,"Habilidades de apresentação: redação de discursos, slides e entrega",E-Learning Development Fund,Beginner,,4.6,ESPECIALIZAÇÃO,"Habilidades de Apresentação: Redação de Discursos, Slides e Entrega — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 47k"
+CRS97C5FE,Otimização da estratégia de preços,BCG,Beginner,,4.8,ESPECIALIZAÇÃO,Otimização da Estratégia de Preços — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 20k
+CRS04ABF2,Primeiros Socorros Psicológicos (PAP),Universitat Autònoma de Barcelona,Mixed,,4.8,CURSO,Primeiros Socorros Psicológicos (PAP) — Misto — CURSO. Alunos matriculados: 280k
+CRS7E94DB,Capital privado e capital de risco,Università Bocconi,Mixed,,4.8,CURSO,Private Equity e Venture Capital — Misto — CURSO. Alunos matriculados: 79k
+CRS6FF9D6,Modelos Gráficos Probabilísticos 1: Representação,Stanford University,Advanced,,4.7,CURSO,Modelos Gráficos Probabilísticos 1: Representação — Avançado — CURSO. Alunos matriculados: 68k
+CRSA3E78E,Probabilidade e Estatística: Para p ou não para p?,University of London,Beginner,,4.6,CURSO,Probabilidade e Estatística: Para p ou não para p? — Iniciante — CURSO. Alunos matriculados: 36k
+CRSD93147,Mineração de processos: ciência de dados em ação,Eindhoven University of Technology,Intermediate,,4.8,CURSO,Mineração de Processos: Ciência de Dados em Ação — Intermediário — CURSO. Alunos matriculados: 39k
+CRSF5B2DF,"Fundamentos de programação com JavaScript, HTML e CSS",Duke University,Beginner,,4.6,CURSO,"Fundamentos de Programação com JavaScript, HTML e CSS — Iniciante — CURSO. Alunos matriculados: 250k"
+CRSF316A0,Fundamentos de programação,Duke University,Beginner,,4.7,CURSO,Fundamentos de Programação - Iniciante - CURSO. Alunos matriculados: 19k
+CRS9143AE,Programação para todos (Introdução ao Python),University of Michigan,Mixed,,4.8,CURSO,"Programação para todos (Introdução ao Python) — Misto — CURSO. Alunos matriculados: 1,3m"
+CRS36E07B,Programando com Google Go,"University of California, Irvine",Intermediate,,4.6,ESPECIALIZAÇÃO,Programação com Google Go — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 18k
+CRSC21FFC,Execução do Projeto,"University of California, Irvine",Beginner,,4.2,CURSO,Execução de Projetos — Iniciante — CURSO. Alunos matriculados: 70k
+CRS8F715C,Lançamento do Projeto,"University of California, Irvine",Beginner,,4.7,CURSO,Lançamento do Projeto — Iniciante — CURSO. Alunos matriculados: 190k
+CRS4A51B5,Gerenciamento de projetos e outras ferramentas para desenvolvimento de carreira,"University of California, Irvine",Beginner,,4.6,ESPECIALIZAÇÃO,Gestão de Projetos e Outras Ferramentas para Desenvolvimento de Carreira — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 440k
+CRS44CB39,Princípios e Práticas de Gerenciamento de Projetos,"University of California, Irvine",Beginner,,4.7,ESPECIALIZAÇÃO,Princípios e Práticas de Gerenciamento de Projetos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 230k
+CRS480623,Primeiros socorros psicológicos,Johns Hopkins University,Mixed,,4.8,CURSO,Primeiros Socorros Psicológicos — Misto — CURSO. Alunos matriculados: 190k
+CRS26BD6E,Desafios das políticas públicas do século 21,University of Virginia,Beginner,,4.6,CURSO,Desafios das Políticas Públicas do Século 21 — Iniciante — CURSO. Alunos matriculados: 52k
+CRSE51EA9,Noções básicas de Python,University of Michigan,Beginner,,4.8,CURSO,Noções básicas de Python - Iniciante - CURSO. Alunos matriculados: 110k
+CRS243156,Classes e herança Python,University of Michigan,Intermediate,,4.7,CURSO,Classes e herança Python - Intermediário - CURSO. Alunos matriculados: 21k
+CRS60DBB4,Estruturas de dados Python,University of Michigan,Mixed,,4.9,CURSO,Estruturas de dados Python - mistas - CURSO. Alunos matriculados: 420k
+CRS6992DE,"Funções, arquivos e dicionários Python",University of Michigan,Beginner,,4.8,CURSO,"Funções, arquivos e dicionários Python - Iniciante - CURSO. Alunos matriculados: 26k"
+CRS9A6AE4,Python e estatísticas para análise financeira,The Hong Kong University of Science and Technology,Intermediate,,4.4,CURSO,Python e Estatística para Análise Financeira — Intermediário — CURSO. Alunos matriculados: 41k
+CRSE1164B,Python para ciência de dados e IA,IBM,Beginner,,4.6,CURSO,Python para Ciência de Dados e IA - Iniciante - CURSO. Alunos matriculados: 170k
+CRS0DB503,Python para todos,University of Michigan,Beginner,,4.8,ESPECIALIZAÇÃO,"Python para todos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 1,5m"
+CRS040E2A,Métodos Quantitativos,University of Amsterdam,Mixed,,4.7,CURSO,Métodos Quantitativos — Misto — CURSO. Alunos matriculados: 69k
+CRS1300EC,Identidades Queering: Sexualidade LGBTQ+ e Identidade de Gênero,University of Colorado System,Beginner,,4.9,CURSO,Identidades Queering: Sexualidade LGBTQ+ e Identidade de Gênero — Iniciante — CURSO. Alunos matriculados: 3k
+CRS32C964,Programação R,Johns Hopkins University,Intermediate,,4.6,CURSO,Programação R - Intermediário - CURSO. Alunos matriculados: 480k
+CRS6B583F,"Pronto, definido, futuro! Introdução ao pensamento futuro",Institute for the Future,Beginner,,4.8,CURSO,"Pronto, definido, futuro! Introdução ao Pensamento Futuro - Iniciante - CURSO. Alunos matriculados: 7,7k"
+CRSBD1E95,Sistemas de recomendação,University of Minnesota,Intermediate,,4.3,ESPECIALIZAÇÃO,Sistemas de Recomendação — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 29k
+CRS8A5929,"Recrutamento, contratação e integração de funcionários",University of Minnesota,Mixed,,4.7,CURSO,"Recrutamento, contratação e integração de funcionários - Misto - CURSO. Alunos matriculados: 35k"
+CRS44F899,Aprendizagem por Reforço,University of Alberta,Intermediate,,4.7,ESPECIALIZAÇÃO,Aprendizagem por Reforço - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRSBB136A,Energia Renovável e Empreendedorismo em Construção Verde,Duke University,Beginner,,4.7,CURSO,Empreendedorismo em Energia Renovável e Construção Verde - Iniciante - CURSO. Alunos matriculados: 24k
+CRS30A40A,Relatórios extrafinanceiros e estratégia de RSE,ESSEC Business School,Beginner,,4.7,CURSO,"Relatórios extrafinanceiros e estratégia de RSE — Iniciante — CURSO. Alunos matriculados: 5,2k"
+CRSC3E255,Engenharia de Requisitos: Especificações de Software Seguro,University of Colorado System,Beginner,,4.6,ESPECIALIZAÇÃO,"Engenharia de Requisitos: Especificações de Software Seguro — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 7,2k"
+CRS2A714D,Gerenciamento e compartilhamento de dados de pesquisa,The University of Edinburgh,Mixed,,4.6,CURSO,Gerenciamento e Compartilhamento de Dados de Pesquisa — Misto — CURSO. Alunos matriculados: 16k
+CRSB4C25F,"Resiliência em crianças expostas a traumas, desastres e guerra: perspectivas globais",University of Minnesota,Mixed,,4.8,CURSO,"Resiliência em Crianças Expostas a Traumas, Desastres e Guerra: Perspectivas Globais — Mistas — CURSO. Alunos matriculados: 15k"
+CRS2848E7,Desenvolvimento e design de sites responsivos,"Goldsmiths, University of London",Beginner,,4.5,ESPECIALIZAÇÃO,Desenvolvimento e Design de Sites Responsivos — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 170k
+CRSCA88D6,Repensando o Direito Tributário Internacional,Universiteit Leiden,Mixed,,4.9,CURSO,Repensando o Direito Tributário Internacional — Misto — CURSO. Alunos matriculados: 36k
+CRS370784,Revisão Sistemática e Meta-análise,Universidade Estadual de Campinas,Intermediate,,4.9,CURSO,Revisão Sistemática e Meta-análise — Intermediate — COURSE. Students enrolled: 17k
+CRSC98C19,Robótica,University of Pennsylvania,Beginner,,4.4,ESPECIALIZAÇÃO,Robótica — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 120k
+CRS0E71E1,Arquitetura Romana,Yale University,Beginner,,4.9,CURSO,Arquitetura Romana — Iniciante — CURSO. Alunos matriculados: 30k
+CRS61D75A,Alfabeto Russo,Saint Petersburg State University,Beginner,,4.7,CURSO,"Alfabeto Russo — Iniciante — CURSO. Alunos matriculados: 3,2k"
+CRS9AFE75,Russo para iniciantes A1. Idioma russo: A1,Saint Petersburg State University,Beginner,,4.7,ESPECIALIZAÇÃO,Russo para iniciantes A1. Língua Russa: A1 - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 7k
+CRS5FC61F,Sucesso na mudança,ESSEC Business School,Mixed,,4.5,CURSO,Alcançando a Mudança - Misto - CURSO. Alunos matriculados: 33k
+CRS0215B4,Programas SAS,SAS,Beginner,,4.8,CERTIFICADO PROFISSIONAL,Programador SAS — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 370k
+CRS657C9A,Análise Visual de Negócios SAS,SAS,Beginner,,4.6,CERTIFICADO PROFISSIONAL,"SAS Visual Business Analytics — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 2,6k"
+CRS26DA52,SQL para ciência de dados,"University of California, Davis",Beginner,,4.6,CURSO,SQL para Ciência de Dados — Iniciante — CURSO. Alunos matriculados: 160k
+CRSFB6473,Operações/Gestão de Vendas,West Virginia University,Beginner,,4.4,ESPECIALIZAÇÃO,"Operações/Gestão de Vendas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,6k"
+CRSFF9EDE,Treinamento de vendas para equipes de alto desempenho,HubSpot Academy,Beginner,,4.7,ESPECIALIZAÇÃO,Treinamento de Vendas para Equipes de Alto Desempenho — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 16k
+CRS723585,Métodos de aprendizagem baseados em amostras,University of Alberta,Intermediate,,4.8,CURSO,"Métodos de Aprendizagem Baseados em Amostras - Intermediário - CURSO. Alunos matriculados: 6,8k"
+CRSF382F2,Escalando Operações: Vinculando Estratégia e Execução,Northwestern University,Mixed,,4.5,CURSO,Escalando Operações: Vinculando Estratégia e Execução - Misto - CURSO. Alunos matriculados: 12k
+CRSB19CCE,Saúde Escolar para Crianças e Adolescentes,University of Colorado System,Beginner,,4.8,ESPECIALIZAÇÃO,"Saúde Escolar de Crianças e Adolescentes — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 9,1k"
+CRS3D8F6C,Ciência do Exercício,University of Colorado Boulder,Beginner,,4.8,CURSO,Ciência do Exercício - Iniciante - CURSO. Alunos matriculados: 140k
+CRS92A38D,Fundamentos de otimização de mecanismos de pesquisa,"University of California, Davis",Mixed,,4.7,CURSO,Fundamentos de otimização de mecanismos de pesquisa - mistos - CURSO. Alunos matriculados: 47k
+CRS579F84,Práticas de codificação segura,"University of California, Davis",Intermediate,,4.4,ESPECIALIZAÇÃO,"Práticas de Codificação Segura — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 6,4k"
+CRS7285E9,Desafios de segurança e proteção em um mundo globalizado,Universiteit Leiden,Beginner,,4.7,CURSO,Desafios de Segurança e Proteção em um Mundo Globalizado — Iniciante — CURSO. Alunos matriculados: 14k
+CRS8AA100,Segurança no Google Cloud Platform,Google Cloud,Intermediate,,4.7,ESPECIALIZAÇÃO,Segurança no Google Cloud Platform — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 300k
+CRSA5E24A,Carros autônomos,University of Toronto,Advanced,,4.7,ESPECIALIZAÇÃO,Carros Autônomos — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 39k
+CRS783AA2,Modelos de sequência,deeplearning.ai,Intermediate,,4.8,CURSO,Modelos de Sequência - Intermediário - CURSO. Alunos matriculados: 14k
+CRSB06A8F,Sexualidade...muito mais que sexo,Universidad de los Andes,Beginner,,4.8,CURSO,Sexualidade...muito mais que sexo — Iniciante — CURSO. Alunos matriculados: 110k
+CRS46E788,Visões Aguçadas: Um Workshop de Poesia,California Institute of the Arts,Beginner,,4.7,CURSO,Visões Aguçadas: Uma Oficina de Poesia — Iniciante — CURSO. Alunos matriculados: 61k
+CRS7E2D35,Engenharia de confiabilidade do local: medindo e gerenciando a confiabilidade,Google Cloud,Advanced,,4.5,CURSO,Engenharia de Confiabilidade do Site: Medindo e Gerenciando Confiabilidade - Avançado - CURSO. Alunos matriculados: 16k
+CRS5B82E7,Cinturão Verde Seis Sigma,University System of Georgia,Intermediate,,4.7,ESPECIALIZAÇÃO,Six Sigma Green Belt — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 18k
+CRS211121,Seis Sigma e a Organização (Avançado),University System of Georgia,Intermediate,,4.7,CURSO,Seis Sigma e a Organização (Avançado) — Intermediário — CURSO. Alunos matriculados: 15k
+CRS1640A9,"Sono: Neurobiologia, Medicina e Sociedade",University of Michigan,Beginner,,4.8,CURSO,"Sono: Neurobiologia, Medicina e Sociedade - Iniciante - CURSO. Alunos matriculados: 20k"
+CRSE5E48E,Cidades Inteligentes – Gestão de Infraestruturas Urbanas Inteligentes,École Polytechnique Fédérale de Lausanne,Beginner,,4.6,CURSO,Cidades Inteligentes – Gestão de Infraestruturas Urbanas Inteligentes — Iniciante — CURSO. Alunos matriculados: 22k
+CRS189186,Empreendedorismo Social,Copenhagen Business School,Beginner,,4.6,ESPECIALIZAÇÃO,Empreendedorismo Social — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 13k
+CRSCB61D6,Marketing em mídias sociais,Northwestern University,Beginner,,4.6,ESPECIALIZAÇÃO,Marketing em Mídias Sociais — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 130k
+CRS7CBD83,"Normas Sociais, Mudança Social I",University of Pennsylvania,Beginner,,4.6,CURSO,"Normas Sociais, Mudança Social I — Iniciante — CURSO. Alunos matriculados: 78k"
+CRS0D00BA,Política Social para Serviços Sociais e Profissionais de Saúde,Columbia University,Beginner,,4.8,ESPECIALIZAÇÃO,"Política Social para Serviços Sociais e Profissionais de Saúde — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 4,2k"
+CRS1EB082,Psicologia Social,Wesleyan University,Beginner,,4.7,CURSO,Psicologia Social — Iniciante — CURSO. Alunos matriculados: 220k
+CRSD23A88,Redes Sociais e Económicas: Modelos e Análise,Stanford University,Advanced,,4.8,CURSO,Redes Sociais e Econômicas: Modelos e Análises — Avançado — CURSO. Alunos matriculados: 42k
+CRS5D5B95,Design e Arquitetura de Software,University of Alberta,Beginner,,4.6,ESPECIALIZAÇÃO,Design e Arquitetura de Software — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 60k
+CRS0196DD,Ciclo de vida de desenvolvimento de software,University of Minnesota,Intermediate,,4.6,ESPECIALIZAÇÃO,Ciclo de Vida de Desenvolvimento de Software — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 34k
+CRS52E214,Processos de Software e Práticas Ágeis,University of Alberta,Mixed,,4.7,CURSO,Processos de Software e Práticas Ágeis — Misto — CURSO. Alunos matriculados: 60k
+CRSF31888,Gerenciamento de produtos de software,University of Alberta,Beginner,,4.6,ESPECIALIZAÇÃO,Gestão de Produtos de Software — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 110k
+CRS3F390E,Noções básicas de energia solar,The State University of New York,Beginner,,4.8,CURSO,Noções básicas de energia solar - Iniciante - CURSO. Alunos matriculados: 17k
+CRS1CF3DD,Composição: Escrevendo as Letras,Berklee College of Music,Beginner,,4.8,CURSO,Composição: Escrevendo a Letra — Iniciante — CURSO. Alunos matriculados: 68k
+CRSE51503,Suporte de tecnologia da informação do Google,Crece con Google,Beginner,,4.9,CERTIFICADO PROFISSIONAL,"Suporte de Tecnologia da Informação do Google — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 8,8k"
+CRS64BF09,Dinâmica e controle de naves espaciais,University of Colorado Boulder,Advanced,,4.8,ESPECIALIZAÇÃO,Dinâmica e Controle de Naves Espaciais - Avançado - ESPECIALIZAÇÃO. Alunos matriculados: 12k
+CRSB27DF5,Vocabulário espanhol: conhecendo pessoas,"University of California, Davis",Beginner,,4.6,CURSO,Vocabulário Espanhol: Conhecendo Pessoas — Iniciante — CURSO. Alunos matriculados: 71k
+CRSDF3119,"Fale inglês profissionalmente: pessoalmente, online e por telefone",Georgia Institute of Technology,Mixed,,4.6,CURSO,"Fale inglês profissionalmente: pessoalmente, online e por telefone — Misto — CURSO. Alunos matriculados: 430k"
+CRS989168,Marketing Esportivo,Northwestern University,Intermediate,,4.7,CURSO,Marketing Esportivo – Intermediário – CURSO. Alunos matriculados: 12k
+CRS022685,Esportes e Sociedade,Duke University,Mixed,,4.8,CURSO,Esporte e Sociedade — Misto — CURSO. Alunos matriculados: 16k
+CRS417F1E,Introdução de Stanford à alimentação e saúde,Stanford University,Beginner,,4.7,CURSO,Introdução à Alimentação e Saúde de Stanford - Iniciante - CURSO. Alunos matriculados: 370k
+CRS203475,Curso de curta duração de Stanford sobre amamentação,Stanford University,Beginner,,4.7,CURSO,Curso Breve de Stanford sobre Amamentação - Iniciante - CURSO. Alunos matriculados: 17k
+CRS6AF64E,Análise Estatística com R para Saúde Pública,Imperial College London,Beginner,,4.7,ESPECIALIZAÇÃO,Análise Estatística com R para Saúde Pública — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 16k
+CRSF4C74F,Estatísticas com Python,University of Michigan,Beginner,,4.6,ESPECIALIZAÇÃO,Estatística com Python — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 34k
+CRSDC1EED,Estatísticas com R,Duke University,Beginner,,4.7,ESPECIALIZAÇÃO,Estatística com R — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 220k
+CRS826310,Histórias de infecção,Stanford University,Intermediate,,4.9,CURSO,Histórias de Infecção – Intermediário – CURSO. Alunos matriculados: 28k
+CRSCB243E,Análise Estratégica de Negócios,ESSEC Business School,Advanced,,4.3,ESPECIALIZAÇÃO,Análise Estratégica de Negócios — Avançado — ESPECIALIZAÇÃO. Alunos matriculados: 60k
+CRS6CE76C,Gestão Estratégica de Negócios - Microeconomia,"University of California, Irvine",Beginner,,4.7,CURSO,"Gestão Estratégica de Negócios - Microeconomia — Iniciante — CURSO. Alunos matriculados: 9,5k"
+CRS541D9B,Liderança e Gestão Estratégica,University of Illinois at Urbana-Champaign,Beginner,,4.7,ESPECIALIZAÇÃO,Liderança e Gestão Estratégica — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 100k
+CRSC4A1CC,Gestão Estratégica,Copenhagen Business School,Mixed,,4.7,CURSO,Gestão Estratégica — Mista — CURSO. Alunos matriculados: 58k
+CRS78B201,Gestão Estratégica e Inovação,Copenhagen Business School,Beginner,,4.7,ESPECIALIZAÇÃO,Gestão Estratégica e Inovação — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 68k
+CRS3CDDA5,Gestão Estratégica de Vendas,Fundação Instituto de Administração,Intermediate,,4.5,ESPECIALIZAÇÃO,"Gestão Estratégica de Vendas – Intermediário – ESPECIALIZAÇÃO. Alunos matriculados: 9,2k"
+CRS2CE5D1,Estratégias: Gestão para Vantagem Competitiva Global,Macquarie University,Intermediate,,4.8,ESPECIALIZAÇÃO,Estratégias: Gestão para Vantagem Competitiva Global - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 30k
+CRS914C85,Estratégia e Sustentabilidade,IESE Business School,Beginner,,4.6,CURSO,Estratégia e Sustentabilidade — Iniciante — CURSO. Alunos matriculados: 11k
+CRS3D4D5A,Estruturação de projetos de aprendizado de máquina,deeplearning.ai,Beginner,,4.8,CURSO,Estruturação de Projetos de Machine Learning — Iniciante — CURSO. Alunos matriculados: 220k
+CRS505A83,Sucesso,University of Pennsylvania,Beginner,,4.8,CURSO,Sucesso — Iniciante — CURSO. Alunos matriculados: 38k
+CRSA8D6AB,Negociação bem-sucedida: estratégias e habilidades essenciais,University of Michigan,Mixed,,4.8,CURSO,Negociação de Sucesso: Estratégias e Habilidades Essenciais — Misto — CURSO. Alunos matriculados: 750k
+CRS020724,Estatísticas resumidas em saúde pública,Johns Hopkins University,Beginner,,4.8,CURSO,Estatística Resumida em Saúde Pública — Iniciante — CURSO. Alunos matriculados: 11k
+CRS075E3C,Análise da cadeia de suprimentos,Rutgers the State University of New Jersey,Beginner,,4.7,CURSO,"Análise da Cadeia de Suprimentos - Iniciante - CURSO. Alunos matriculados: 7,9k"
+CRSE07C71,Finanças da cadeia de suprimentos e tecnologia Blockchain,New York Institute of Finance,Intermediate,,4.6,ESPECIALIZAÇÃO,"Financiamento da Cadeia de Suprimentos e Tecnologia Blockchain - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 4,9k"
+CRS8534AC,Logística da Cadeia de Suprimentos,Rutgers the State University of New Jersey,Beginner,,4.7,CURSO,Logística da Cadeia de Suprimentos - Iniciante - CURSO. Alunos matriculados: 66k
+CRSBD5476,Gestão da cadeia de abastecimento,Rutgers the State University of New Jersey,Beginner,,4.7,ESPECIALIZAÇÃO,Supply Chain Management — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 82k
+CRSFD8EFD,Operações da cadeia de suprimentos,Rutgers the State University of New Jersey,Beginner,,4.8,CURSO,Operações da Cadeia de Suprimentos - Iniciante - CURSO. Alunos matriculados: 24k
+CRSE3C6F4,Princípios da Cadeia de Fornecimento,Georgia Institute of Technology,Mixed,,4.6,CURSO,Princípios da Cadeia de Suprimentos - Misto - CURSO. Alunos matriculados: 29k
+CRS596BEF,Apoiar crianças com dificuldades de leitura e escrita,UCL Institute of Education,Mixed,,4.8,CURSO,Apoio a crianças com dificuldades de leitura e escrita — Misto — CURSO. Alunos matriculados: 50k
+CRS1BCDCB,Coleta e análise de dados de pesquisa,"University of Maryland, College Park",Beginner,,4.3,ESPECIALIZAÇÃO,Coleta e análise de dados de pesquisas — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 45k
+CRS793ED0,Turismo Sustentável – promovendo a saúde pública ambiental,University of Copenhagen,Beginner,,4.6,CURSO,"Turismo Sustentável – promovendo a saúde pública ambiental — Iniciante — CURSO. Alunos matriculados: 9,4k"
+CRS9706EB,Desenvolvedor de aplicativos iOS Swift 5,LearnQuest,Beginner,,4.5,ESPECIALIZAÇÃO,"Desenvolvedor de aplicativos Swift 5 iOS — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 3,9k"
+CRS010F17,Administração de sistemas e serviços de infraestrutura de TI,Google,Beginner,,4.7,CURSO,Serviços de Administração de Sistemas e Infraestrutura de TI — Iniciante — CURSO. Alunos matriculados: 62k
+CRSD1BFB5,Biologia de Sistemas e Biotecnologia,Icahn School of Medicine at Mount Sinai,Intermediate,,4.4,ESPECIALIZAÇÃO,Biologia de Sistemas e Biotecnologia - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 48k
+CRS7CCC96,Pensamento Sistêmico em Saúde Pública,Johns Hopkins University,Mixed,,4.9,CURSO,Pensamento Sistêmico em Saúde Pública — Misto — CURSO. Alunos matriculados: 33k
+CRSB2C527,"Certificado TESOL, Parte 1: Ensine Inglês Agora!",Arizona State University,Beginner,,4.9,ESPECIALIZAÇÃO,"Certificado TESOL, Parte 1: Ensine Inglês Agora! — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 100k"
+CRSCE6004,"Certificado TESOL, Parte 2: Ensine Inglês Agora!",Arizona State University,Beginner,,4.9,ESPECIALIZAÇÃO,"Certificado TESOL, Parte 2: Ensine Inglês Agora! — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 62k"
+CRS61B245,Ensine Inglês agora! Princípios Fundamentais,Arizona State University,Mixed,,4.9,CURSO,Ensine Inglês agora! Princípios Fundamentais - Misto - CURSO. Alunos matriculados: 81k
+CRSB8EA7C,Ensine Inglês agora! Ensino de idiomas on-line,Arizona State University,Intermediate,,4.4,CURSO,"Ensine Inglês agora! Ensino de Idiomas Online - Intermediário - CURSO. Alunos matriculados: 8,5k"
+CRS216EC4,Ensinando Caráter e Criando Salas de Aula Positivas,Relay Graduate School of Education,Mixed,,4.8,CURSO,Ensinando Caráter e Criando Salas de Aula Positivas - Misto - CURSO. Alunos matriculados: 53k
+CRS4D55B6,Habilidades de trabalho em equipe: comunicação eficaz em grupos,University of Colorado Boulder,Beginner,,4.8,CURSO,Habilidades de trabalho em equipe: Comunicação eficaz em grupos — Iniciante — CURSO. Alunos matriculados: 49k
+CRS79C5B1,Fundamentos de suporte técnico,Google,Beginner,,4.8,CURSO,Fundamentos de Suporte Técnico — Iniciante — CURSO. Alunos matriculados: 280k
+CRS898A76,TensorFlow na prática,deeplearning.ai,Intermediate,,4.7,ESPECIALIZAÇÃO,TensorFlow na Prática — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 170k
+CRS5FB488,TensorFlow: dados e implantação,deeplearning.ai,Intermediate,,4.5,ESPECIALIZAÇÃO,TensorFlow: Dados e implantação — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 12k
+CRS561B36,Terrorismo e Contraterrorismo: Comparando Teoria e Prática,Universiteit Leiden,Beginner,,4.8,CURSO,Terrorismo e Contraterrorismo: Comparando Teoria e Prática — Iniciante — CURSO. Alunos matriculados: 90k
+CRS444152,O cérebro viciado,Emory University,Beginner,,4.6,CURSO,O Cérebro Viciado - Iniciante - CURSO. Alunos matriculados: 130k
+CRS433F6D,A Arte da Produção Musical,Berklee College of Music,Intermediate,,4.8,CURSO,A Arte da Produção Musical - Intermediário - CURSO. Alunos matriculados: 47k
+CRS144F13,A Arte de Vendas: Dominando o Processo de Venda,Northwestern University,Beginner,,4.7,ESPECIALIZAÇÃO,A Arte de Vendas: Dominando o Processo de Venda — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRS397A1E,As artes e a ciência dos relacionamentos: compreendendo as necessidades humanas,University of Toronto,Beginner,,4.5,CURSO,As Artes e a Ciência dos Relacionamentos: Compreendendo as Necessidades Humanas - Iniciante - CURSO. Alunos matriculados: 73k
+CRS371C4B,Os bits e bytes das redes de computadores,Google,Beginner,,4.7,CURSO,Os bits e bytes das redes de computadores - Iniciante - CURSO. Alunos matriculados: 130k
+CRSDB33EF,O negócio dos cuidados de saúde,University of Pennsylvania,Beginner,,4.6,ESPECIALIZAÇÃO,O Negócio da Saúde — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 22k
+CRS0EA291,O negócio da produção musical,Berklee College of Music,Beginner,,4.8,ESPECIALIZAÇÃO,O Negócio da Produção Musical — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 84k
+CRS7FCD28,A mudança da ordem global,Universiteit Leiden,Intermediate,,4.7,CURSO,A Mudança da Ordem Global - Intermediário - CURSO. Alunos matriculados: 23k
+CRS9C157B,O Ciclo: Gestão de Organizações Artísticas e Culturais de Sucesso,"University of Maryland, College Park",Beginner,,4.8,CURSO,O Ciclo: Gestão de Organizações Artísticas e Culturais de Sucesso - Iniciante - CURSO. Alunos matriculados: 11k
+CRSEE8FEF,O músico faça você mesmo,Berklee College of Music,Beginner,,4.8,ESPECIALIZAÇÃO,O Músico DIY — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 120k
+CRS88E72E,A caixa de ferramentas do cientista de dados,Johns Hopkins University,Mixed,,4.6,CURSO,A caixa de ferramentas do cientista de dados - mista - CURSO. Alunos matriculados: 420k
+CRS8E503E,A Economia da Prestação de Cuidados de Saúde,University of Pennsylvania,Mixed,,4.8,CURSO,"A Economia da Prestação de Cuidados de Saúde - Mista - CURSO. Alunos matriculados: 7,2k"
+CRS1FA5E8,A crise financeira global,Yale University,Mixed,,4.8,CURSO,A Crise Financeira Global — Mista — CURSO. Alunos matriculados: 84k
+CRSF83241,O Curso de Cavalos: Introdução aos Cuidados Básicos e Manejo,University of Florida,Mixed,,4.9,CURSO,Curso de Cavalos: Introdução aos Cuidados Básicos e Manejo - Misto - CURSO. Alunos matriculados: 29k
+CRSECB45E,O kit de ferramentas do gerente: um guia prático para gerenciar pessoas no trabalho,"Birkbeck, University of London",Mixed,,4.6,CURSO,O Kit de Ferramentas do Gerente: Um Guia Prático para Gestão de Pessoas no Trabalho - Misto - CURSO. Alunos matriculados: 47k
+CRS261F6E,"O mundo moderno, parte um: história global de 1760 a 1910",University of Virginia,Beginner,,4.8,CURSO,"O Mundo Moderno, Parte Um: História Global de 1760 a 1910 — Iniciante — CURSO. Alunos matriculados: 130k"
+CRSFA3A93,"O mundo moderno, parte dois: história global desde 1910",University of Virginia,Beginner,,4.8,CURSO,"O Mundo Moderno, Parte Dois: História Global desde 1910 — Iniciante — CURSO. Alunos matriculados: 47k"
+CRSE8788D,A Cavidade Oral: Portal para Saúde e Doença,University of Pennsylvania,Intermediate,,4.9,CURSO,"A Cavidade Oral: Portal para Saúde e Doença - Intermediário - CURSO. Alunos matriculados: 9,4k"
+CRS0925DA,O poder da macroeconomia: princípios econômicos no mundo real,"University of California, Irvine",Mixed,,4.6,CURSO,O Poder da Macroeconomia: Princípios Econômicos no Mundo Real — Misto — CURSO. Alunos matriculados: 180k
+CRS56F5AE,O poder da microeconomia: princípios econômicos no mundo real,"University of California, Irvine",Mixed,,4.7,CURSO,O Poder da Microeconomia: Princípios Econômicos no Mundo Real — Misto — CURSO. Alunos matriculados: 120k
+CRS0BA8BF,A pronúncia do inglês americano,"University of California, Irvine",Beginner,,4.6,ESPECIALIZAÇÃO,"A Pronúncia do Inglês Americano — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 1,7k"
+CRSB59F6B,A Ciência da Gastronomia,The Hong Kong University of Science and Technology,Mixed,,4.6,CURSO,A Ciência da Gastronomia — Mista — CURSO. Alunos matriculados: 50k
+CRS70BDDE,A Ciência das Células-Tronco,American Museum of Natural History,Intermediate,,4.7,CURSO,A Ciência das Células-Tronco - Intermediário - CURSO. Alunos matriculados: 12k
+CRSCC8DB1,A ciência do sucesso: o que os pesquisadores sabem que você deve saber,University of Michigan,Beginner,,4.8,CURSO,A Ciência do Sucesso: O que os pesquisadores sabem que você deve saber - Iniciante - CURSO. Alunos matriculados: 59k
+CRSF0A268,A Ciência do Treinamento de Jovens Atletas,University of Florida,Beginner,,4.9,CURSO,A Ciência do Treinamento de Jovens Atletas — Iniciante — CURSO. Alunos matriculados: 13k
+CRS8D0B0E,A Ciência do Bem-Estar,Yale University,Mixed,,4.9,CURSO,"A Ciência do Bem-Estar - Misto - CURSO. Alunos matriculados: 2,5m"
+CRS11CDF1,O Cantor Compositor,Berklee College of Music,Beginner,,4.8,ESPECIALIZAÇÃO,O Cantor Compositor — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 320k
+CRSA5E7F4,O Contexto Social da Saúde e Doença Mental,University of Toronto,Mixed,,4.6,CURSO,O Contexto Social da Saúde e Doença Mental — Misto — CURSO. Alunos matriculados: 19k
+CRS1AA313,A estratégia de marketing de conteúdo,"University of California, Davis",Intermediate,,4.5,CURSO,A Estratégia de Marketing de Conteúdo - Intermediário - CURSO. Alunos matriculados: 100k
+CRSF5A040,Os Objetivos de Desenvolvimento Sustentável – Uma visão global e transdisciplinar para o futuro,University of Copenhagen,Beginner,,4.8,CURSO,Os Objetivos de Desenvolvimento Sustentável – Uma visão global e transdisciplinar para o futuro — Iniciante — CURSO. Alunos matriculados: 26k
+CRS79F819,O Professor e a Aprendizagem Social e Emocional (SEL),University of Colorado Boulder,Beginner,,4.7,ESPECIALIZAÇÃO,"O Professor e a Aprendizagem Social e Emocional (SEL) — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 5,2k"
+CRSB4D9A6,A Tecnologia de Produção Musical,Berklee College of Music,Beginner,,4.8,CURSO,A Tecnologia da Produção Musical — Iniciante — CURSO. Alunos matriculados: 28k
+CRS9B2150,A verdade sobre cães e gatos,The University of Edinburgh,Mixed,,4.7,CURSO,A verdade sobre cães e gatos - mistos - CURSO. Alunos matriculados: 33k
+CRS69A450,O valor oculto – Lean na manufatura e nos serviços,École des Ponts ParisTech,Beginner,,4.7,CURSO,O valor oculto – Lean em manufatura e serviços – Iniciante – CURSO. Alunos matriculados: 14k
+CRSB2B22B,Pense novamente: como entender os argumentos,Duke University,Beginner,,4.6,CURSO,Pense novamente I: Como entender argumentos - Iniciante - CURSO. Alunos matriculados: 200 mil
+CRS28D6BE,Ferramentas para ciência de dados,IBM,Beginner,,4.6,CURSO,Ferramentas para Ciência de Dados — Iniciante — CURSO. Alunos matriculados: 120k
+CRS1AFC42,Estratégias de negociação em mercados emergentes,Indian School of Business,Beginner,,4.3,ESPECIALIZAÇÃO,Estratégias de Negociação em Mercados Emergentes — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 68k
+CRSEB6CA6,"Narrativa transmídia: mundos narrativos, tecnologias emergentes e públicos globais",UNSW Sydney (The University of New South Wales),Mixed,,4.8,CURSO,"Narrativa Transmídia: Mundos narrativos, tecnologias emergentes e públicos globais — Misto — CURSO. Alunos matriculados: 45k"
+CRSBCD8EB,Pronúncia complicada do inglês americano,"University of California, Irvine",Beginner,,4.7,CURSO,Pronúncia complicada do inglês americano - Iniciante - CURSO. Alunos matriculados: 110k
+CRSBCBAA8,Transtornos do espectro do autismo: diagnóstico,University of Geneva,Intermediate,,4.9,CURSO,"Transtornos do espectro do autismo: diagnóstico — Intermediário — CURSO. Alunos matriculados: 5,4k"
+CRSE038A7,Tributação Federal dos EUA,University of Illinois at Urbana-Champaign,Intermediate,,4.8,ESPECIALIZAÇÃO,Tributação Federal dos EUA - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 12k
+CRSE90E49,Gerenciamento de Projetos UCI,"University of California, Irvine",Beginner,,4.6,CERTIFICADO PROFISSIONAL,Gerenciamento de Projetos UCI — Iniciante — CERTIFICADO PROFISSIONAL. Alunos matriculados: 44k
+CRSE8B6E1,Design de UI/UX,California Institute of the Arts,Beginner,,4.7,ESPECIALIZAÇÃO,UI / UX Design — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 68k
+CRSDE9996,Fundamentos de design UX,California Institute of the Arts,Beginner,,4.8,CURSO,Fundamentos de UX Design - Iniciante - CURSO. Alunos matriculados: 25k
+CRS56678D,Compreendendo a metástase do câncer,Johns Hopkins University,Beginner,,4.8,CURSO,Compreendendo a metástase do câncer - Iniciante - CURSO. Alunos matriculados: 29k
+CRS743878,Compreendendo a pesquisa clínica: por trás das estatísticas,University of Cape Town,Mixed,,4.8,CURSO,Compreendendo a pesquisa clínica: por trás das estatísticas - mista - CURSO. Alunos matriculados: 78k
+CRS81D5F7,Compreendendo Einstein: A Teoria Especial da Relatividade,Stanford University,Beginner,,4.9,CURSO,Compreendendo Einstein: A Teoria Especial da Relatividade - Iniciante - CURSO. Alunos matriculados: 89k
+CRS5C5D37,Compreendendo a pesquisa médica: seu amigo do Facebook está errado,Yale University,Beginner,,4.8,CURSO,Compreendendo a pesquisa médica: seu amigo do Facebook está errado - iniciante - CURSO. Alunos matriculados: 24k
+CRS87780D,Compreendendo as finanças modernas,American Institute of Business and Economics,Intermediate,,4.4,ESPECIALIZAÇÃO,Compreendendo as finanças modernas - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 11k
+CRS2071A6,Compreendendo as plantas - Parte I: O que uma planta sabe,Tel Aviv University,Beginner,,4.8,CURSO,Compreendendo as Plantas - Parte I: O que uma Planta Sabe — Iniciante — CURSO. Alunos matriculados: 49k
+CRSD869BD,Compreendendo os métodos de pesquisa,SOAS University of London,Mixed,,4.5,CURSO,Compreendendo Métodos de Pesquisa - Misto - CURSO. Alunos matriculados: 120k
+CRS62259E,Compreendendo e visualizando dados com Python,University of Michigan,Beginner,,4.7,CURSO,Compreendendo e visualizando dados com Python — Iniciante — CURSO. Alunos matriculados: 30k
+CRS79BC3E,Compreendendo o cérebro: a neurobiologia da vida cotidiana,The University of Chicago,Beginner,,4.9,CURSO,Compreendendo o Cérebro: A Neurobiologia da Vida Cotidiana — Iniciante — CURSO. Alunos matriculados: 130k
+CRS06D60F,Preparação para o exame de programador certificado Unity,Unity,Intermediate,,4.5,ESPECIALIZAÇÃO,"Preparação para o exame de programador certificado Unity - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 6,1k"
+CRS6443C9,Unity XR: como criar aplicativos AR e VR,Unity,Beginner,,4.2,ESPECIALIZAÇÃO,Unity XR: Como construir aplicativos AR e VR — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 12k
+CRS197A1C,Ensino Universitário,The University of Hong Kong,Beginner,,4.8,CURSO,"Docência Universitária — Iniciante — CURSO. Alunos matriculados: 9,5k"
+CRSAE34FA,Desvendando a cidade do ciclismo,University of Amsterdam,Intermediate,,4.9,CURSO,"Desvendando a Cidade do Ciclismo — Intermediário — CURSO. Alunos matriculados: 3,9k"
+CRS82698F,Pesquisa e Design de Experiência do Usuário,University of Michigan,Beginner,,4.8,ESPECIALIZAÇÃO,Pesquisa e Design de Experiência do Usuário — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRS47490B,Design de interface do usuário,University of Minnesota,Intermediate,,4.6,ESPECIALIZAÇÃO,Design de Interface de Usuário — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 43k
+CRSBADA54,Usando bancos de dados com Python,University of Michigan,Mixed,,4.8,CURSO,Usando bancos de dados com Python — Misto — CURSO. Alunos matriculados: 220k
+CRS04F214,Usando Python para acessar dados da web,University of Michigan,Mixed,,4.8,CURSO,Usando Python para acessar dados da Web - Misto - CURSO. Alunos matriculados: 310k
+CRS43DAA0,Usando Python para interagir com o sistema operacional,Google,Beginner,,4.7,CURSO,Usando Python para interagir com o sistema operacional — Iniciante — CURSO. Alunos matriculados: 19k
+CRS23DA16,Gestão da Cadeia de Valor,University of Illinois at Urbana-Champaign,Intermediate,,4.7,ESPECIALIZAÇÃO,Gestão da Cadeia de Valor — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 63k
+CRSEA38A7,Controle de versão com Git,Atlassian,Mixed,,4.8,CURSO,Controle de versão com Git — Misto — CURSO. Alunos matriculados: 40k
+CRS2D6209,Marketing viral e como criar conteúdo contagioso,University of Pennsylvania,Mixed,,4.7,CURSO,Marketing Viral e Como Criar Conteúdo Contagioso - Misto - CURSO. Alunos matriculados: 150k
+CRS449B8F,Realidade Virtual,"Goldsmiths, University of London",Beginner,,4.7,ESPECIALIZAÇÃO,Realidade Virtual — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 37k
+CRS9129EA,Professor virtual,"University of California, Irvine",Beginner,,4.3,ESPECIALIZAÇÃO,Professor Virtual — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 23k
+CRS6475FF,Sinais vitais: entendendo o que o corpo está nos dizendo,University of Pennsylvania,Mixed,,4.8,CURSO,Sinais vitais: entendendo o que o corpo está nos dizendo - Misto - CURSO. Alunos matriculados: 190k
+CRS7C9805,Aplicativos da Web para todos,University of Michigan,Intermediate,,4.8,ESPECIALIZAÇÃO,Aplicativos Web para Todos — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 120k
+CRSED4BE2,Web Design para Todos: Noções Básicas de Desenvolvimento e Codificação Web,University of Michigan,Beginner,,4.7,ESPECIALIZAÇÃO,Web Design para Todos: Noções Básicas de Desenvolvimento e Codificação Web - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 280k
+CRSB47CAC,Controle de peso: além do equilíbrio de calorias,Emory University,Beginner,,4.7,CURSO,Controle de peso: além do equilíbrio de calorias - Iniciante - CURSO. Alunos matriculados: 34k
+CRSC45B90,O que é arte contemporânea?,The Museum of Modern Art,Beginner,,4.7,CURSO,O que é arte contemporânea? — Iniciante — CURSO. Alunos matriculados: 120k
+CRS6ACCA3,Que futuro para a educação?,UCL Institute of Education,Mixed,,4.7,CURSO,Que futuro para a educação? — Misto — CURSO. Alunos matriculados: 35k
+CRSB2EC7A,O que é conformidade?,University of Pennsylvania,Mixed,,4.8,CURSO,"O que é conformidade? — Misto — CURSO. Alunos matriculados: 6,2k"
+CRS1093CF,O que é ciência de dados?,IBM,Beginner,,4.7,CURSO,O que é ciência de dados? — Iniciante — CURSO. Alunos matriculados: 260k
+CRS0264B1,O que é social?,Northwestern University,Mixed,,4.6,CURSO,O que é social? — Misto — CURSO. Alunos matriculados: 94k
+CRS6AFBDF,Degustação de Vinhos: Técnicas Sensoriais para Análise de Vinhos,"University of California, Davis",Beginner,,4.7,CURSO,Degustação de Vinhos: Técnicas Sensoriais para Análise de Vinhos — Iniciante — CURSO. Alunos matriculados: 32k
+CRS625B22,Maravilhas do Antigo Egito,University of Pennsylvania,Intermediate,,4.8,CURSO,Maravilhas do Egito Antigo — Intermediário — CURSO. Alunos matriculados: 17k
+CRSF28F2F,Escreva um roteiro de longa-metragem para cinema ou televisão,Michigan State University,Beginner,,4.9,CURSO,Escreva um roteiro de longa-metragem para cinema ou televisão - iniciante - CURSO. Alunos matriculados: 12k
+CRSD27A03,Escreva e-mails profissionais em inglês,Georgia Institute of Technology,Mixed,,4.7,CURSO,Escreva Emails Profissionais em Inglês — Misto — CURSO. Alunos matriculados: 270k
+CRSE17559,Escreva seu primeiro romance,Michigan State University,Beginner,,4.4,CURSO,Escreva seu primeiro romance - Iniciante - CURSO. Alunos matriculados: 18k
+CRS1E67DF,Escrevendo nas Ciências,Stanford University,Beginner,,4.9,CURSO,Redação em Ciências — Iniciante — CURSO. Alunos matriculados: 140k
+CRS8A8166,Ecologias de e-Learning: abordagens inovadoras de ensino e aprendizagem para a era digital,University of Illinois at Urbana-Champaign,Mixed,,4.5,CURSO,Ecologias de e-Learning: Abordagens Inovadoras de Ensino e Aprendizagem para a Era Digital — Misto — CURSO. Alunos matriculados: 17k
+CRS6458FF,Desenvolvimento de aplicativos iOS com Swift,University of Toronto,Intermediate,,3.9,ESPECIALIZAÇÃO,Desenvolvimento de Apps iOS com Swift — Intermediário — ESPECIALIZAÇÃO. Alunos matriculados: 76k
+CRS62EA89,O que os bons gestores fazem? Principais prioridades da gestão,IESE Business School,Beginner,,4.7,CURSO,O que os bons gestores fazem? Prioridades da Alta Gestão - Iniciante - CURSO. Alunos matriculados: 25k
+CRS649006,Estude na França: curso intermediário de francês B1-B2,École Polytechnique,Intermediate,,4.8,CURSO,Estude na França: Curso intermediário de francês B1-B2 — Intermediário — CURSO. Alunos matriculados: 190k
+CRS1CFE43,Sucesso Profissional,"University of California, Irvine",Beginner,,4.5,ESPECIALIZAÇÃO,Éxito Profissional — Iniciante — ESPECIALIZAÇÃO. Alunos matriculados: 69k
+CRS62E3BA,A arte de fazer negócios,Saint Petersburg State University,Beginner,,4.6,ESPECIALIZAÇÃO,A arte de fazer negócios - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 14k
+CRSA5C26D,A arte do desenvolvimento em C++ moderno,E-Learning Development Fund,Intermediate,,4.9,ESPECIALIZAÇÃO,A arte do desenvolvimento em C++ moderno - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 68k
+CRSC84535,Finanças corporativas e valor da empresa,National Research University Higher School of Economics,Beginner,,4.5,ESPECIALIZAÇÃO,Finanças corporativas e valor da empresa - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 16k
+CRS8A6743,Matemática e Python para análise de dados,E-Learning Development Fund,Beginner,,4.8,CURSO,Matemática e Python para Análise de Dados - Iniciante - CURSO. Alunos matriculados: 67k
+CRSB34337,Aprendizado de máquina e análise de dados,E-Learning Development Fund,Intermediate,,4.7,ESPECIALIZAÇÃO,Aprendizado de máquina e análise de dados - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 77k
+CRS5A53DE,Noções básicas de marketing digital,National Research University Higher School of Economics,Intermediate,,4.5,ESPECIALIZAÇÃO,Fundamentos de Marketing Digital - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 19k
+CRSA9FD49,Noções básicas de programação Python,National Research University Higher School of Economics,Beginner,,4.6,CURSO,Noções básicas de programação Python - Iniciante - CURSO. Alunos matriculados: 83k
+CRS5AF392,Fundamentos do Desenvolvimento C++: White Belt,E-Learning Development Fund,Intermediate,,4.9,CURSO,Fundamentos de desenvolvimento em C++: faixa branca - Intermediário - CURSO. Alunos matriculados: 41k
+CRS1FDD81,Mergulhe em Python,Moscow Institute of Physics and Technology,Intermediate,,4.7,CURSO,Mergulhe em Python - Intermediário - CURSO. Alunos matriculados: 45k
+CRSE86AC4,Programação Python,Mail.Ru Group,Intermediate,,4.5,ESPECIALIZAÇÃO,Programação Python - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 52k
+CRSDB7207,Psicolinguística,Saint Petersburg State University,Mixed,,4.8,CURSO,Psicolinguística — Mista — CURSO. Alunos matriculados: 21k
+CRSC96034,Desenvolvimento de interface: layout e JavaScript,E-Learning Development Fund,Intermediate,,4.5,ESPECIALIZAÇÃO,Desenvolvimento de interfaces: layout e JavaScript - Intermediário - ESPECIALIZAÇÃO. Alunos matriculados: 30k
+CRSE8EE5A,Russo como língua estrangeira,Saint Petersburg State University,Intermediate,,4.6,ESPECIALIZAÇÃO,"Russo como língua estrangeira – Intermediário – ESPECIALIZAÇÃO. Alunos matriculados: 9,8k"
+CRS6A91E0,Instrumentos financeiros para investidores privados,National Research University Higher School of Economics,Beginner,,4.7,ESPECIALIZAÇÃO,Instrumentos financeiros para investidores privados - Iniciante - ESPECIALIZAÇÃO. Alunos matriculados: 38k
